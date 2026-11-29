@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-11-29T21:44:41.068858Z,sekhmet/issue,0.1.0,100,"Issues that say what went wrong (a code, message, hint and docs link) with typed recoveries that handle them: a state that switches once from Unhandled to Handled, sync or async repairs, and bugs kept apart from failures."
