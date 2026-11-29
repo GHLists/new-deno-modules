@@ -13,15 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 09:22 UTC
+## Latest list — 2026-11-29 21:19 UTC
 
-New modules created between 2026-11-28 08:20 UTC and 2026-11-28 09:22 UTC.
+New modules created between 2026-11-29 20:21 UTC and 2026-11-29 21:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-11-28T09-22-06-829809Z.csv)
+[Full CSV](data/new-deno-modules-2026-11-29T21-19-01-935891Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-28 08:26:26 | [distopia/distopia](https://jsr.io/distopia/distopia) | 0.7.0 | 76 |  |
+| 2026-11-29 20:23:45 | [sunasty/pii-redactor](https://jsr.io/sunasty/pii-redactor) | 1.0.1 | 94 | Zero-dependency reversible PII tokenizer and GDPR redactor for emails, IBANs (M… |
+| 2026-11-29 20:29:19 | [sunasty/einvoice-parser](https://jsr.io/sunasty/einvoice-parser) | 1.0.1 | 88 | Zero-dependency EN 16931, Factur-X, ZUGFeRD, and XRechnung (CII & UBL 2.1) XML… |
+| 2026-11-29 20:29:49 | [sunasty/email-headers](https://jsr.io/sunasty/email-headers) | 1.0.1 | 82 | Zero-dependency RFC 5322/2047 email header forensics, Received hop latency wate… |
+| 2026-11-29 20:29:52 | [sunasty/asn1-pki](https://jsr.io/sunasty/asn1-pki) | 1.0.1 | 100 | Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Bro… |
 
 ## Data source
 

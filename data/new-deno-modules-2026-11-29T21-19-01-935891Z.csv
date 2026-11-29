@@ -1,0 +1,5 @@
+created_at,package,version,score,description
+2026-11-29T20:23:45.051376Z,sunasty/pii-redactor,1.0.1,94,"Zero-dependency reversible PII tokenizer and GDPR redactor for emails, IBANs (Mod-97), cards (Luhn), IPv4, phones, regional IDs, CSV, and JSON."
+2026-11-29T20:29:19.092761Z,sunasty/einvoice-parser,1.0.1,88,"Zero-dependency EN 16931, Factur-X, ZUGFeRD, and XRechnung (CII & UBL 2.1) XML e-invoice parser, XXE guard, and arithmetic validator."
+2026-11-29T20:29:49.766108Z,sunasty/email-headers,1.0.1,82,"Zero-dependency RFC 5322/2047 email header forensics, Received hop latency waterfall, SPF/DKIM/DMARC parser, and spoofing comparison."
+2026-11-29T20:29:52.74688Z,sunasty/asn1-pki,1.0.1,100,"Zero-dependency ASN.1 DER parser/encoder, X.509 & PKCS#10 CSR inspector, CA/Browser Forum linter, and WebCrypto CSR builder."
