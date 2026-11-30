@@ -13,15 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 22:19 UTC
+## Latest list — 2026-11-30 02:22 UTC
 
-New modules created between 2026-11-29 21:19 UTC and 2026-11-29 22:19 UTC.
+New modules created between 2026-11-30 01:20 UTC and 2026-11-30 02:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-11-29T22-19-28-888851Z.csv)
+[Full CSV](data/new-deno-modules-2026-11-30T02-22-13-079924Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 21:44:41 | [sekhmet/issue](https://jsr.io/sekhmet/issue) | 0.1.0 | 100 | Issues that say what went wrong (a code, message, hint and docs link) with type… |
+| 2026-11-30 02:11:17 | [sherotree/gif-to-livephoto](https://jsr.io/sherotree/gif-to-livephoto) | 0.1.0 | 82 |  |
+| 2026-11-30 02:11:39 | [sherotree/livephoto-to-gif](https://jsr.io/sherotree/livephoto-to-gif) | 0.1.0 | 82 |  |
+| 2026-11-30 02:11:43 | [sherotree/livephoto-to-photo](https://jsr.io/sherotree/livephoto-to-photo) | 0.1.0 | 76 |  |
 
 ## Data source
 
