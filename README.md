@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 10:18 UTC
+## Latest list — 2026-11-30 14:22 UTC
 
-New modules created between 2026-11-30 09:19 UTC and 2026-11-30 10:18 UTC.
+New modules created between 2026-11-30 13:20 UTC and 2026-11-30 14:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-11-30T10-18-55-479505Z.csv)
+[Full CSV](data/new-deno-modules-2026-11-30T14-22-01-037381Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 09:40:46 | [rabbit-company/webauthn](https://jsr.io/rabbit-company/webauthn) | 1.0.1 | 100 | WebAuthn registration and authentication for servers and browsers |
+| 2026-11-30 14:01:02 | [skmtc/gen-md-types](https://jsr.io/skmtc/gen-md-types) | 0.1.0 | 35 |  |
+| 2026-11-30 14:14:42 | [aistudio12/request-planner](https://jsr.io/aistudio12/request-planner) | 0.1.0 | 76 |  |
 
 ## Data source
 
