@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 04:20 UTC
+## Latest list — 2026-12-01 05:20 UTC
 
-New modules created between 2026-12-01 03:21 UTC and 2026-12-01 04:20 UTC.
+New modules created between 2026-12-01 04:20 UTC and 2026-12-01 05:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-01T04-20-39-569454Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-01T05-20-16-832889Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 03:47:24 | [ipdatum/sdk](https://jsr.io/ipdatum/sdk) | 1.0.0 | 82 |  |
+| 2026-12-01 04:26:44 | [rabbit-company/ed25519](https://jsr.io/rabbit-company/ed25519) | 1.0.0 | 100 | Ed25519 signatures for JavaScript, compiled to WebAssembly from RustCrypto |
+| 2026-12-01 04:41:23 | [rabbit-company/x-wing](https://jsr.io/rabbit-company/x-wing) | 1.0.0 | 100 | X-Wing hybrid post-quantum key encapsulation (X25519 + ML-KEM-768) for JavaScri… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,package,version,score,description
+2026-12-01T04:26:44.048104Z,rabbit-company/ed25519,1.0.0,100,"Ed25519 signatures for JavaScript, compiled to WebAssembly from RustCrypto"
+2026-12-01T04:41:23.57882Z,rabbit-company/x-wing,1.0.0,100,"X-Wing hybrid post-quantum key encapsulation (X25519 + ML-KEM-768) for JavaScript, compiled to WebAssembly from RustCrypto"
