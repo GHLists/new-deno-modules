@@ -13,17 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 17:21 UTC
+## Latest list — 2026-12-01 20:22 UTC
 
-New modules created between 2026-12-01 16:22 UTC and 2026-12-01 17:21 UTC.
+New modules created between 2026-12-01 19:21 UTC and 2026-12-01 20:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-01T17-21-47-043317Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-01T20-22-31-364251Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 16:23:47 | [superstudio/vellum-core](https://jsr.io/superstudio/vellum-core) | 0.1.0 | 29 |  |
-| 2026-12-01 16:26:28 | [superstudio/vellum-compiler-bedrock](https://jsr.io/superstudio/vellum-compiler-bedrock) | 0.1.0 | 29 |  |
-| 2026-12-01 16:28:46 | [superstudio/vellum-cli](https://jsr.io/superstudio/vellum-cli) | 0.1.0 | 29 |  |
+| 2026-12-01 19:37:39 | [tioniq/jrx](https://jsr.io/tioniq/jrx) | 0.1.0 | 70 |  |
 
 ## Data source
 
