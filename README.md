@@ -13,16 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 05:20 UTC
+## Latest list — 2026-12-01 17:21 UTC
 
-New modules created between 2026-12-01 04:20 UTC and 2026-12-01 05:20 UTC.
+New modules created between 2026-12-01 16:22 UTC and 2026-12-01 17:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-01T05-20-16-832889Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-01T17-21-47-043317Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 04:26:44 | [rabbit-company/ed25519](https://jsr.io/rabbit-company/ed25519) | 1.0.0 | 100 | Ed25519 signatures for JavaScript, compiled to WebAssembly from RustCrypto |
-| 2026-12-01 04:41:23 | [rabbit-company/x-wing](https://jsr.io/rabbit-company/x-wing) | 1.0.0 | 100 | X-Wing hybrid post-quantum key encapsulation (X25519 + ML-KEM-768) for JavaScri… |
+| 2026-12-01 16:23:47 | [superstudio/vellum-core](https://jsr.io/superstudio/vellum-core) | 0.1.0 | 29 |  |
+| 2026-12-01 16:26:28 | [superstudio/vellum-compiler-bedrock](https://jsr.io/superstudio/vellum-compiler-bedrock) | 0.1.0 | 29 |  |
+| 2026-12-01 16:28:46 | [superstudio/vellum-cli](https://jsr.io/superstudio/vellum-cli) | 0.1.0 | 29 |  |
 
 ## Data source
 
