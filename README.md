@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 13:22 UTC
+## Latest list — 2026-12-02 15:21 UTC
 
-New modules created between 2026-12-02 12:20 UTC and 2026-12-02 13:22 UTC.
+New modules created between 2026-12-02 14:21 UTC and 2026-12-02 15:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-02T13-22-06-980285Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-02T15-21-19-592313Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 12:59:47 | [realdigit/editor](https://jsr.io/realdigit/editor) | 0.1.0 | 70 |  |
+| 2026-12-02 14:42:06 | [panit/surge-auth-react](https://jsr.io/panit/surge-auth-react) | 0.1.0 | 70 |  |
 
 ## Data source
 
