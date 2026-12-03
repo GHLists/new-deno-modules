@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-03T09:50:18.800394Z,rabbit-company/curve448,1.0.0,100,"Ed448 signatures and X448 key agreement for JavaScript, compiled to WebAssembly from RustCrypto"

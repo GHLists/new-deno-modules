@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 07:21 UTC
+## Latest list — 2026-12-03 10:19 UTC
 
-New modules created between 2026-12-03 06:21 UTC and 2026-12-03 07:21 UTC.
+New modules created between 2026-12-03 09:22 UTC and 2026-12-03 10:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-03T07-21-32-788384Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-03T10-19-24-493109Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 06:33:59 | [0c71/logosaur](https://jsr.io/0c71/logosaur) | 0.2.2 | 100 | A tiny, colorful, zero-dependency structured logger for Bun and TypeScript 🦖 |
+| 2026-12-03 09:50:18 | [rabbit-company/curve448](https://jsr.io/rabbit-company/curve448) | 1.0.0 | 100 | Ed448 signatures and X448 key agreement for JavaScript, compiled to WebAssembly… |
 
 ## Data source
 
