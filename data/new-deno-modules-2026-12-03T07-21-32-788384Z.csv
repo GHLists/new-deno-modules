@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-03T06:33:59.572884Z,0c71/logosaur,0.2.2,100,"A tiny, colorful, zero-dependency structured logger for Bun and TypeScript 🦖"

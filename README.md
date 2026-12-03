@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:20 UTC
+## Latest list — 2026-12-03 07:21 UTC
 
-New modules created between 2026-12-03 02:22 UTC and 2026-12-03 03:20 UTC.
+New modules created between 2026-12-03 06:21 UTC and 2026-12-03 07:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-03T03-20-57-982922Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-03T07-21-32-788384Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 02:59:27 | [casys/mcp-fmi](https://jsr.io/casys/mcp-fmi) | 0.1.1 | 82 |  |
-| 2026-12-03 03:00:15 | [casys/mcp-openfoam](https://jsr.io/casys/mcp-openfoam) | 0.1.1 | 82 |  |
+| 2026-12-03 06:33:59 | [0c71/logosaur](https://jsr.io/0c71/logosaur) | 0.2.2 | 100 | A tiny, colorful, zero-dependency structured logger for Bun and TypeScript 🦖 |
 
 ## Data source
 
