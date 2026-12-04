@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 14:20 UTC
+## Latest list — 2026-12-04 03:22 UTC
 
-New modules created between 2026-12-03 13:22 UTC and 2026-12-03 14:20 UTC.
+New modules created between 2026-12-04 02:18 UTC and 2026-12-04 03:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-03T14-20-55-088453Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-04T03-22-17-510394Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 14:00:10 | [oisigma/drawdown](https://jsr.io/oisigma/drawdown) | 0.1.0 | 82 |  |
+| 2026-12-04 03:10:23 | [casys/mcp-blender](https://jsr.io/casys/mcp-blender) | 0.1.0 | 88 |  |
 
 ## Data source
 
