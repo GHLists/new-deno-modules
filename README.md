@@ -13,15 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 13:22 UTC
+## Latest list — 2026-12-04 15:18 UTC
 
-New modules created between 2026-12-04 12:21 UTC and 2026-12-04 13:22 UTC.
+New modules created between 2026-12-04 14:21 UTC and 2026-12-04 15:18 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-04T13-22-40-734275Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-04T15-18-40-900924Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 12:28:28 | [tioniq/json-rpc](https://jsr.io/tioniq/json-rpc) | 0.1.0 | 64 |  |
+| 2026-12-04 14:27:07 | [casys/mcp-propulsion](https://jsr.io/casys/mcp-propulsion) | 0.1.1 | 58 |  |
+| 2026-12-04 14:28:05 | [casys/mcp-thermal](https://jsr.io/casys/mcp-thermal) | 0.1.0 | 58 |  |
+| 2026-12-04 14:29:01 | [casys/mcp-control](https://jsr.io/casys/mcp-control) | 0.1.0 | 58 |  |
+| 2026-12-04 14:30:00 | [casys/mcp-safety](https://jsr.io/casys/mcp-safety) | 0.1.0 | 52 |  |
 
 ## Data source
 
