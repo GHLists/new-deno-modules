@@ -13,27 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 18:20 UTC
+## Latest list — 2026-12-05 20:20 UTC
 
-New modules created between 2026-12-05 17:20 UTC and 2026-12-05 18:20 UTC.
+New modules created between 2026-12-05 19:19 UTC and 2026-12-05 20:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-05T18-20-38-530201Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-05T20-20-39-239373Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 17:55:41 | [skmtc/gen-csharp-stj](https://jsr.io/skmtc/gen-csharp-stj) | 0.1.0 | 52 |  |
-| 2026-12-05 17:56:52 | [skmtc/gen-csharp-http](https://jsr.io/skmtc/gen-csharp-http) | 0.1.0 | 47 |  |
-| 2026-12-05 17:57:24 | [skmtc/gen-erlang-json](https://jsr.io/skmtc/gen-erlang-json) | 0.1.0 | 58 |  |
-| 2026-12-05 17:57:32 | [skmtc/gen-erlang-httpc](https://jsr.io/skmtc/gen-erlang-httpc) | 0.1.0 | 41 |  |
-| 2026-12-05 17:58:30 | [skmtc/gen-java-http](https://jsr.io/skmtc/gen-java-http) | 0.1.0 | 47 |  |
-| 2026-12-05 17:58:37 | [skmtc/gen-php-dto](https://jsr.io/skmtc/gen-php-dto) | 0.1.0 | 58 |  |
-| 2026-12-05 17:59:38 | [skmtc/gen-php-guzzle](https://jsr.io/skmtc/gen-php-guzzle) | 0.1.0 | 47 |  |
-| 2026-12-05 17:59:48 | [skmtc/gen-swift-codable](https://jsr.io/skmtc/gen-swift-codable) | 0.1.0 | 52 |  |
-| 2026-12-05 17:59:58 | [skmtc/gen-swift-urlsession](https://jsr.io/skmtc/gen-swift-urlsession) | 0.1.0 | 47 |  |
-| 2026-12-05 18:02:32 | [skmtc/gen-scala-circe](https://jsr.io/skmtc/gen-scala-circe) | 0.1.0 | 52 |  |
-| 2026-12-05 18:03:12 | [skmtc/gen-scala-sttp](https://jsr.io/skmtc/gen-scala-sttp) | 0.1.0 | 41 |  |
-| 2026-12-05 18:03:25 | [skmtc/gen-ruby-data](https://jsr.io/skmtc/gen-ruby-data) | 0.1.0 | 58 |  |
-| 2026-12-05 18:03:37 | [skmtc/gen-ruby-faraday](https://jsr.io/skmtc/gen-ruby-faraday) | 0.1.0 | 47 |  |
+| 2026-12-05 20:08:54 | [drhema/subq-toolkit](https://jsr.io/drhema/subq-toolkit) | 0.1.0 | 76 | Unofficial TypeScript SDK for the SubQ API: Savant long-context chat with reque… |
 
 ## Data source
 

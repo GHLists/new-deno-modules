@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-05T20:08:54.945957Z,drhema/subq-toolkit,0.1.0,76,"Unofficial TypeScript SDK for the SubQ API: Savant long-context chat with request guards and typed errors, plus Snap typed decisions."
