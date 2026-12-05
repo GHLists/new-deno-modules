@@ -13,15 +13,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:19 UTC
+## Latest list — 2026-12-05 07:20 UTC
 
-New modules created between 2026-12-05 03:21 UTC and 2026-12-05 04:19 UTC.
+New modules created between 2026-12-05 06:22 UTC and 2026-12-05 07:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-05T04-19-51-396223Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-05T07-20-33-785261Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 03:45:54 | [a-utils-a/bit-utils](https://jsr.io/a-utils-a/bit-utils) | 0.0.1 | 76 |  |
+| 2026-12-05 06:36:41 | [gsrjs/penumbra-black-plague](https://jsr.io/gsrjs/penumbra-black-plague) | 0.1.4 | 64 |  |
+| 2026-12-05 06:38:12 | [gsrjs/amnesia-tdd](https://jsr.io/gsrjs/amnesia-tdd) | 0.1.4 | 70 |  |
+| 2026-12-05 06:38:28 | [gsrjs/amnesia-amfp](https://jsr.io/gsrjs/amnesia-amfp) | 0.1.4 | 70 |  |
+| 2026-12-05 06:38:48 | [gsrjs/wolf3d](https://jsr.io/gsrjs/wolf3d) | 0.1.3 | 58 |  |
+| 2026-12-05 06:44:42 | [gsrjs/quake2](https://jsr.io/gsrjs/quake2) | 0.1.4 | 58 |  |
+| 2026-12-05 06:44:58 | [gsrjs/realrtcw](https://jsr.io/gsrjs/realrtcw) | 0.1.3 | 52 |  |
+| 2026-12-05 06:45:28 | [gsrjs/doom3](https://jsr.io/gsrjs/doom3) | 0.1.6 | 64 |  |
+| 2026-12-05 06:47:13 | [gsrjs/quake4](https://jsr.io/gsrjs/quake4) | 0.1.3 | 52 |  |
 
 ## Data source
 
