@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 14:21 UTC
+## Latest list — 2026-12-05 15:19 UTC
 
-New modules created between 2026-12-05 13:19 UTC and 2026-12-05 14:21 UTC.
+New modules created between 2026-12-05 14:21 UTC and 2026-12-05 15:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-05T14-21-11-797612Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-05T15-19-35-057728Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 13:25:26 | [yaks/dom](https://jsr.io/yaks/dom) | 0.2.36 | 88 |  |
-| 2026-12-05 13:34:54 | [yaks/copy](https://jsr.io/yaks/copy) | 0.2.36 | 94 | An app's copy as a file of keyed snippets: read by key, filled by slot, set by… |
+| 2026-12-05 14:49:09 | [jayobado/pages](https://jsr.io/jayobado/pages) | 0.2.0 | 82 |  |
 
 ## Data source
 
