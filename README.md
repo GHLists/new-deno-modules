@@ -13,17 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 10:22 UTC
+## Latest list — 2026-12-05 12:20 UTC
 
-New modules created between 2026-12-05 09:19 UTC and 2026-12-05 10:22 UTC.
+New modules created between 2026-12-05 11:20 UTC and 2026-12-05 12:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-05T10-22-22-834948Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-05T12-20-18-827193Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 09:44:32 | [sigport/elements](https://jsr.io/sigport/elements) | 0.1.1 | 47 |  |
-| 2026-12-05 09:44:58 | [sigport/apps](https://jsr.io/sigport/apps) | 1.0.0 | 88 |  |
-| 2026-12-05 09:45:07 | [sigport/core](https://jsr.io/sigport/core) | 0.1.0 | 47 |  |
+| 2026-12-05 11:55:17 | [a-g-a/query](https://jsr.io/a-g-a/query) | 0.0.1 | 76 | simple object querying/filtering for typescript |
 
 ## Data source
 
