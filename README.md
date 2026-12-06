@@ -13,15 +13,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 20:20 UTC
+## Latest list — 2026-12-06 05:22 UTC
 
-New modules created between 2026-12-05 19:19 UTC and 2026-12-05 20:20 UTC.
+New modules created between 2026-12-06 04:21 UTC and 2026-12-06 05:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-05T20-20-39-239373Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-06T05-22-32-267944Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 20:08:54 | [drhema/subq-toolkit](https://jsr.io/drhema/subq-toolkit) | 0.1.0 | 76 | Unofficial TypeScript SDK for the SubQ API: Savant long-context chat with reque… |
+| 2026-12-06 04:22:19 | [gyoza/codepark-react](https://jsr.io/gyoza/codepark-react) | 0.1.0 | 35 |  |
+| 2026-12-06 04:22:25 | [gyoza/codepark-web-components](https://jsr.io/gyoza/codepark-web-components) | 0.1.0 | 47 |  |
+| 2026-12-06 04:29:03 | [vidimus/mcp-inventree](https://jsr.io/vidimus/mcp-inventree) | 0.1.0 | 70 |  |
+| 2026-12-06 04:41:17 | [vidimus/mcp-sourcing](https://jsr.io/vidimus/mcp-sourcing) | 0.1.0 | 58 |  |
+| 2026-12-06 04:42:43 | [vidimus/mcp-blender](https://jsr.io/vidimus/mcp-blender) | 0.1.0 | 82 |  |
+| 2026-12-06 04:42:59 | [vidimus/mcp-composites](https://jsr.io/vidimus/mcp-composites) | 0.1.0 | 41 |  |
+| 2026-12-06 04:43:25 | [vidimus/mcp-control](https://jsr.io/vidimus/mcp-control) | 0.1.0 | 52 |  |
+| 2026-12-06 04:43:38 | [vidimus/mcp-opt](https://jsr.io/vidimus/mcp-opt) | 0.1.0 | 58 |  |
+| 2026-12-06 04:44:09 | [vidimus/mcp-thermal](https://jsr.io/vidimus/mcp-thermal) | 0.1.0 | 52 |  |
+| 2026-12-06 04:44:54 | [vidimus/mcp-avl](https://jsr.io/vidimus/mcp-avl) | 0.3.0 | 82 |  |
+| 2026-12-06 04:45:16 | [vidimus/mcp-cnc](https://jsr.io/vidimus/mcp-cnc) | 0.3.1 | 82 |  |
+| 2026-12-06 04:45:36 | [vidimus/mcp-fmi](https://jsr.io/vidimus/mcp-fmi) | 0.3.1 | 82 |  |
+| 2026-12-06 04:46:05 | [vidimus/mcp-openems](https://jsr.io/vidimus/mcp-openems) | 0.2.1 | 82 |  |
+| 2026-12-06 04:46:14 | [vidimus/mcp-openfoam](https://jsr.io/vidimus/mcp-openfoam) | 0.5.0 | 82 |  |
+| 2026-12-06 04:46:54 | [vidimus/mcp-propulsion](https://jsr.io/vidimus/mcp-propulsion) | 0.1.1 | 52 |  |
+| 2026-12-06 04:47:06 | [vidimus/mcp-safety](https://jsr.io/vidimus/mcp-safety) | 0.1.0 | 47 |  |
+| 2026-12-06 04:47:28 | [vidimus/mcp-render](https://jsr.io/vidimus/mcp-render) | 0.1.0 | 76 |  |
+| 2026-12-06 04:47:47 | [vidimus/mcp-slm](https://jsr.io/vidimus/mcp-slm) | 0.1.0 | 82 |  |
+| 2026-12-06 04:48:01 | [vidimus/mcp-sysml-toolkit](https://jsr.io/vidimus/mcp-sysml-toolkit) | 0.1.0 | 58 |  |
+| 2026-12-06 04:48:38 | [vidimus/mcp-build123d](https://jsr.io/vidimus/mcp-build123d) | 0.10.0 | 64 |  |
+| 2026-12-06 04:49:03 | [vidimus/mcp-calculix](https://jsr.io/vidimus/mcp-calculix) | 0.10.1 | 58 |  |
+| 2026-12-06 04:51:39 | [vidimus/mcp-tolerance](https://jsr.io/vidimus/mcp-tolerance) | 0.3.5 | 64 |  |
 
 ## Data source
 
