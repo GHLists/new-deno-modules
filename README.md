@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 17:21 UTC
+## Latest list — 2026-12-06 23:19 UTC
 
-New modules created between 2026-12-06 16:22 UTC and 2026-12-06 17:21 UTC.
+New modules created between 2026-12-06 22:19 UTC and 2026-12-06 23:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-06T17-21-29-109657Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-06T23-19-51-816183Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 17:09:39 | [xzcacademic/study-abroad-audit](https://jsr.io/xzcacademic/study-abroad-audit) | 1.0.0 | 82 |  |
+| 2026-12-06 22:39:46 | [rabbit-company/bcrypt-pbkdf](https://jsr.io/rabbit-company/bcrypt-pbkdf) | 1.0.0 | 100 | OpenSSH-compatible bcrypt PBKDF compiled to WebAssembly from RustCrypto |
 
 ## Data source
 

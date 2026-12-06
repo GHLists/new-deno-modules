@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-06T22:39:46.952055Z,rabbit-company/bcrypt-pbkdf,1.0.0,100,OpenSSH-compatible bcrypt PBKDF compiled to WebAssembly from RustCrypto
