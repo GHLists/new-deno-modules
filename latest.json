@@ -1,14 +1,14 @@
 {
   "baseline": {
-    "count": 19160,
+    "count": 19161,
     "path": "data/deno-modules-baseline.txt.lzma"
   },
   "list": {
     "count": 1,
-    "from": "2026-12-07T01:22:21.072366Z",
-    "path": "data/new-deno-modules-2026-12-07T02-23-22-837883Z.csv",
-    "to": "2026-12-07T02:23:22.837883Z"
+    "from": "2026-12-07T07:21:37.569944Z",
+    "path": "data/new-deno-modules-2026-12-07T08-22-04-609203Z.csv",
+    "to": "2026-12-07T08:22:04.609203Z"
   },
   "source_truncated": false,
-  "window": "2026-12-07T07:21:37.569944Z"
+  "window": "2026-12-07T08:22:04.609203Z"
 }

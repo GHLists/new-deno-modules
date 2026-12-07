@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 02:23 UTC
+## Latest list — 2026-12-07 08:22 UTC
 
-New modules created between 2026-12-07 01:22 UTC and 2026-12-07 02:23 UTC.
+New modules created between 2026-12-07 07:21 UTC and 2026-12-07 08:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-07T02-23-22-837883Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-07T08-22-04-609203Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 01:40:23 | [obscur/apiit](https://jsr.io/obscur/apiit) | 0.2.0 | 70 | Apiit is a TypeScript toolkit for declaring typed API endpoints. It infers inpu… |
+| 2026-12-07 07:32:59 | [whitebox/html-jsx](https://jsr.io/whitebox/html-jsx) | 0.1.0 | 100 | Whitebox integration for html-jsx |
 
 ## Data source
 
