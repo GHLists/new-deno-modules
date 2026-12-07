@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 11:20 UTC
+## Latest list — 2026-12-07 14:22 UTC
 
-New modules created between 2026-12-07 10:22 UTC and 2026-12-07 11:20 UTC.
+New modules created between 2026-12-07 13:19 UTC and 2026-12-07 14:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-07T11-20-04-877186Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-07T14-22-27-621539Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 11:08:31 | [coinlore/coinlore-crypto-api](https://jsr.io/coinlore/coinlore-crypto-api) | 1.0.0 | 58 |  |
+| 2026-12-07 14:10:03 | [didisouzacosta/sentinel](https://jsr.io/didisouzacosta/sentinel) | 0.1.0 | 70 |  |
 
 ## Data source
 
