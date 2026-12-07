@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-07T01:40:23.581387Z,obscur/apiit,0.2.0,70,"Apiit is a TypeScript toolkit for declaring typed API endpoints. It infers input and output types from endpoint definitions and supports pluggable HTTP transports, middleware, and streaming responses."
