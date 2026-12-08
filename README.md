@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 11:21 UTC
+## Latest list — 2026-12-08 13:19 UTC
 
-New modules created between 2026-12-08 10:20 UTC and 2026-12-08 11:21 UTC.
+New modules created between 2026-12-08 12:21 UTC and 2026-12-08 13:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-08T11-21-14-579728Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-08T13-19-03-443709Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 10:53:35 | [vidimus/solver-runtime](https://jsr.io/vidimus/solver-runtime) | 0.2.0 | 82 |  |
+| 2026-12-08 13:00:56 | [jd1378/anamnesql](https://jsr.io/jd1378/anamnesql) | 0.1.2 | 100 | Long-term memory for LLM agents in SQLite: a bitemporal knowledge graph with hy… |
 
 ## Data source
 

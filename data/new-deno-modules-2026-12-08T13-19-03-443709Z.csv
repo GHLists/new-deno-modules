@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-08T13:00:56.714029Z,jd1378/anamnesql,0.1.2,100,"Long-term memory for LLM agents in SQLite: a bitemporal knowledge graph with hybrid search, built for Deno with zero dependencies."
