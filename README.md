@@ -13,27 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 15:22 UTC
+## Latest list — 2026-12-08 18:20 UTC
 
-New modules created between 2026-12-08 14:19 UTC and 2026-12-08 15:22 UTC.
+New modules created between 2026-12-08 17:21 UTC and 2026-12-08 18:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-08T15-22-29-491657Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-08T18-20-44-197638Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 14:49:24 | [anorebel/pi-ano-pringled](https://jsr.io/anorebel/pi-ano-pringled) | 0.1.0 | 29 |  |
-| 2026-12-08 14:49:41 | [anorebel/pi-ano-misc](https://jsr.io/anorebel/pi-ano-misc) | 0.1.0 | 23 |  |
-| 2026-12-08 14:49:49 | [anorebel/pi-ano-ui](https://jsr.io/anorebel/pi-ano-ui) | 0.1.0 | 47 |  |
-| 2026-12-08 14:49:58 | [anorebel/pi-ano-diff-review](https://jsr.io/anorebel/pi-ano-diff-review) | 0.1.0 | 17 |  |
-| 2026-12-08 14:50:06 | [anorebel/pi-ano-panels](https://jsr.io/anorebel/pi-ano-panels) | 0.1.0 | 41 |  |
-| 2026-12-08 14:50:17 | [anorebel/pi-ano-prompt-stash](https://jsr.io/anorebel/pi-ano-prompt-stash) | 0.1.0 | 29 |  |
-| 2026-12-08 14:50:27 | [anorebel/pi-ano-automode](https://jsr.io/anorebel/pi-ano-automode) | 0.1.0 | 47 |  |
-| 2026-12-08 14:50:37 | [anorebel/pi-ano](https://jsr.io/anorebel/pi-ano) | 0.1.0 | 47 |  |
-| 2026-12-08 14:50:46 | [anorebel/pi-ano-search](https://jsr.io/anorebel/pi-ano-search) | 0.1.0 | 41 |  |
-| 2026-12-08 14:51:07 | [anorebel/pi-ano-settings](https://jsr.io/anorebel/pi-ano-settings) | 0.1.0 | 29 |  |
-| 2026-12-08 14:51:21 | [anorebel/pi-ano-shared](https://jsr.io/anorebel/pi-ano-shared) | 0.1.0 | 41 |  |
-| 2026-12-08 14:51:45 | [anorebel/pi-ano-ask](https://jsr.io/anorebel/pi-ano-ask) | 0.1.0 | 41 |  |
-| 2026-12-08 14:51:55 | [anorebel/pi-ano-clipboard](https://jsr.io/anorebel/pi-ano-clipboard) | 0.1.0 | 17 |  |
+| 2026-12-08 17:30:17 | [vidimus/mcp-machine-elements](https://jsr.io/vidimus/mcp-machine-elements) | 0.1.0 | 58 |  |
+| 2026-12-08 17:36:00 | [vidimus/mcp-materials](https://jsr.io/vidimus/mcp-materials) | 0.1.0 | 64 |  |
 
 ## Data source
 
