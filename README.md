@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 21:22 UTC
+## Latest list — 2026-12-08 23:18 UTC
 
-New modules created between 2026-12-08 20:19 UTC and 2026-12-08 21:22 UTC.
+New modules created between 2026-12-08 22:22 UTC and 2026-12-08 23:18 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-08T21-22-23-457389Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-08T23-18-59-675268Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 20:20:07 | [print-portal/client](https://jsr.io/print-portal/client) | 0.3.1 | 100 | Print from anywhere using ContextVM |
-| 2026-12-08 20:40:23 | [kysely/supabase](https://jsr.io/kysely/supabase) | 0.3.0 | 76 | A toolkit (type translators for now) that allows using your existing Supabase s… |
+| 2026-12-08 22:26:37 | [hzrd149/cvm-kv](https://jsr.io/hzrd149/cvm-kv) | 0.1.0 | 70 | Client tools to connect to a remote KV store over ContextVM |
 
 ## Data source
 
