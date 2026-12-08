@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 18:20 UTC
+## Latest list — 2026-12-08 20:19 UTC
 
-New modules created between 2026-12-08 17:21 UTC and 2026-12-08 18:20 UTC.
+New modules created between 2026-12-08 19:20 UTC and 2026-12-08 20:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-08T18-20-44-197638Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-08T20-19-45-672864Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 17:30:17 | [vidimus/mcp-machine-elements](https://jsr.io/vidimus/mcp-machine-elements) | 0.1.0 | 58 |  |
-| 2026-12-08 17:36:00 | [vidimus/mcp-materials](https://jsr.io/vidimus/mcp-materials) | 0.1.0 | 64 |  |
+| 2026-12-08 19:26:11 | [atlantica/tifinagh](https://jsr.io/atlantica/tifinagh) | 0.1.0 | 52 |  |
 
 ## Data source
 
