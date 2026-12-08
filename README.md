@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 20:19 UTC
+## Latest list — 2026-12-08 21:22 UTC
 
-New modules created between 2026-12-08 19:20 UTC and 2026-12-08 20:19 UTC.
+New modules created between 2026-12-08 20:19 UTC and 2026-12-08 21:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-08T20-19-45-672864Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-08T21-22-23-457389Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 19:26:11 | [atlantica/tifinagh](https://jsr.io/atlantica/tifinagh) | 0.1.0 | 52 |  |
+| 2026-12-08 20:20:07 | [print-portal/client](https://jsr.io/print-portal/client) | 0.3.1 | 100 | Print from anywhere using ContextVM |
+| 2026-12-08 20:40:23 | [kysely/supabase](https://jsr.io/kysely/supabase) | 0.3.0 | 76 | A toolkit (type translators for now) that allows using your existing Supabase s… |
 
 ## Data source
 
