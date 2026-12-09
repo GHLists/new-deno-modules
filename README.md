@@ -13,19 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 07:20 UTC
+## Latest list — 2026-12-09 11:21 UTC
 
-New modules created between 2026-12-09 06:19 UTC and 2026-12-09 07:20 UTC.
+New modules created between 2026-12-09 10:19 UTC and 2026-12-09 11:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-09T07-20-11-15093Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-09T11-21-54-387821Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 06:19:29 | [knock/react](https://jsr.io/knock/react) | 1.1.0 | 52 |  |
-| 2026-12-09 06:23:43 | [knock/sessions](https://jsr.io/knock/sessions) | 1.1.0 | 52 |  |
-| 2026-12-09 06:27:10 | [knock/node](https://jsr.io/knock/node) | 1.1.0 | 52 |  |
-| 2026-12-09 06:30:31 | [knock/nextjs](https://jsr.io/knock/nextjs) | 1.1.0 | 47 |  |
-| 2026-12-09 06:49:08 | [luroa/spec](https://jsr.io/luroa/spec) | 0.1.0 | 88 | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
+| 2026-12-09 10:38:08 | [bates-solutions/content-core](https://jsr.io/bates-solutions/content-core) | 0.1.0 | 76 |  |
 
 ## Data source
 
