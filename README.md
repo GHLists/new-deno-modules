@@ -13,21 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 15:19 UTC
+## Latest list — 2026-12-09 19:21 UTC
 
-New modules created between 2026-12-09 14:19 UTC and 2026-12-09 15:19 UTC.
+New modules created between 2026-12-09 18:19 UTC and 2026-12-09 19:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-09T15-19-46-77918Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-09T19-21-37-756247Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 14:50:12 | [kavel/kavel-mcp](https://jsr.io/kavel/kavel-mcp) | 0.1.0 | 52 |  |
-| 2026-12-09 14:50:33 | [kavel/kavel-video](https://jsr.io/kavel/kavel-video) | 0.1.0 | 52 |  |
-| 2026-12-09 14:50:54 | [kavel/kavel-embed](https://jsr.io/kavel/kavel-embed) | 0.1.0 | 52 |  |
-| 2026-12-09 14:51:12 | [kavel/kavel-hono](https://jsr.io/kavel/kavel-hono) | 0.1.0 | 52 |  |
-| 2026-12-09 15:19:13 | [freeimagetovideo/mcp](https://jsr.io/freeimagetovideo/mcp) | 0.1.0 | 52 |  |
-| 2026-12-09 15:19:30 | [freeimagetovideo/embed](https://jsr.io/freeimagetovideo/embed) | 0.1.0 | 52 |  |
-| 2026-12-09 15:19:40 | [freeimagetovideo/hono](https://jsr.io/freeimagetovideo/hono) | 0.1.0 | 52 |  |
+| 2026-12-09 18:51:38 | [freeimagetovideo/prompt](https://jsr.io/freeimagetovideo/prompt) | 0.1.0 | 58 |  |
 
 ## Data source
 
