@@ -13,17 +13,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 06:19 UTC
+## Latest list — 2026-12-09 07:20 UTC
 
-New modules created between 2026-12-09 05:19 UTC and 2026-12-09 06:19 UTC.
+New modules created between 2026-12-09 06:19 UTC and 2026-12-09 07:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-09T06-19-10-182701Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-09T07-20-11-15093Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 05:35:38 | [stephansama/auto-readme](https://jsr.io/stephansama/auto-readme) | 0.8.1 | 17 |  |
-| 2026-12-09 05:44:33 | [ninjabuilder/agent-brief](https://jsr.io/ninjabuilder/agent-brief) | 0.1.0 | 82 |  |
-| 2026-12-09 06:03:28 | [knock/javascript](https://jsr.io/knock/javascript) | 1.1.0 | 52 |  |
+| 2026-12-09 06:19:29 | [knock/react](https://jsr.io/knock/react) | 1.1.0 | 52 |  |
+| 2026-12-09 06:23:43 | [knock/sessions](https://jsr.io/knock/sessions) | 1.1.0 | 52 |  |
+| 2026-12-09 06:27:10 | [knock/node](https://jsr.io/knock/node) | 1.1.0 | 52 |  |
+| 2026-12-09 06:30:31 | [knock/nextjs](https://jsr.io/knock/nextjs) | 1.1.0 | 47 |  |
+| 2026-12-09 06:49:08 | [luroa/spec](https://jsr.io/luroa/spec) | 0.1.0 | 88 | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
 
 ## Data source
 
