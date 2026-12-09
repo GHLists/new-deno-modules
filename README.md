@@ -13,15 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:20 UTC
+## Latest list — 2026-12-09 06:19 UTC
 
-New modules created between 2026-12-09 03:18 UTC and 2026-12-09 04:20 UTC.
+New modules created between 2026-12-09 05:19 UTC and 2026-12-09 06:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-09T04-20-40-773333Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-09T06-19-10-182701Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 03:33:55 | [bates-solutions/content-indexnow](https://jsr.io/bates-solutions/content-indexnow) | 0.1.0 | 70 |  |
+| 2026-12-09 05:35:38 | [stephansama/auto-readme](https://jsr.io/stephansama/auto-readme) | 0.8.1 | 17 |  |
+| 2026-12-09 05:44:33 | [ninjabuilder/agent-brief](https://jsr.io/ninjabuilder/agent-brief) | 0.1.0 | 82 |  |
+| 2026-12-09 06:03:28 | [knock/javascript](https://jsr.io/knock/javascript) | 1.1.0 | 52 |  |
 
 ## Data source
 
