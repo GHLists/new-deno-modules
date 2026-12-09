@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 23:18 UTC
+## Latest list — 2026-12-09 01:22 UTC
 
-New modules created between 2026-12-08 22:22 UTC and 2026-12-08 23:18 UTC.
+New modules created between 2026-12-09 00:20 UTC and 2026-12-09 01:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-08T23-18-59-675268Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-09T01-22-09-381127Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 22:26:37 | [hzrd149/cvm-kv](https://jsr.io/hzrd149/cvm-kv) | 0.1.0 | 70 | Client tools to connect to a remote KV store over ContextVM |
+| 2026-12-09 00:38:13 | [deckodex/tcg-data](https://jsr.io/deckodex/tcg-data) | 0.1.0 | 76 | Typed client for the Deckodex Public TCG API (Cyberpunk TCG, Gundam Card Game,… |
 
 ## Data source
 
