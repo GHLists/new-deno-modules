@@ -13,19 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 10:22 UTC
+## Latest list — 2026-12-10 14:22 UTC
 
-New modules created between 2026-12-10 09:21 UTC and 2026-12-10 10:22 UTC.
+New modules created between 2026-12-10 13:20 UTC and 2026-12-10 14:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-10T10-22-00-007943Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-10T14-22-52-563398Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 09:23:37 | [luroa/ffmpeg](https://jsr.io/luroa/ffmpeg) | 0.1.0 | 64 |  |
-| 2026-12-10 09:23:49 | [luroa/pricing](https://jsr.io/luroa/pricing) | 0.1.0 | 64 |  |
-| 2026-12-10 09:26:26 | [telegramts/formatters](https://jsr.io/telegramts/formatters) | 3.0.0 | 76 |  |
-| 2026-12-10 09:38:22 | [telegramts/collection](https://jsr.io/telegramts/collection) | 2.1.0 | 70 |  |
-| 2026-12-10 09:44:59 | [telegramts/types](https://jsr.io/telegramts/types) | 1.34.0 | 82 |  |
+| 2026-12-10 13:45:49 | [disgruntleddevs/flint](https://jsr.io/disgruntleddevs/flint) | 0.1.0 | 23 |  |
 
 ## Data source
 
