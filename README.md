@@ -13,15 +13,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 18:21 UTC
+## Latest list — 2026-12-10 19:18 UTC
 
-New modules created between 2026-12-10 17:21 UTC and 2026-12-10 18:21 UTC.
+New modules created between 2026-12-10 18:21 UTC and 2026-12-10 19:18 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-10T18-21-44-363898Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-10T19-18-42-604871Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 17:59:59 | [shibisty/grapesjs-context-menu](https://jsr.io/shibisty/grapesjs-context-menu) | 1.3.1 | 76 |  |
+| 2026-12-10 18:27:30 | [shibisty/grapesjs-fonts](https://jsr.io/shibisty/grapesjs-fonts) | 0.3.1 | 29 |  |
+| 2026-12-10 18:29:34 | [shibisty/grapesjs-plugins-manager](https://jsr.io/shibisty/grapesjs-plugins-manager) | 1.1.1 | 47 |  |
+| 2026-12-10 18:32:25 | [shibisty/grapesjs-export-jsx](https://jsr.io/shibisty/grapesjs-export-jsx) | 1.1.1 | 70 |  |
+| 2026-12-10 18:37:46 | [shibisty/grapesjs-blueprints](https://jsr.io/shibisty/grapesjs-blueprints) | 0.6.0 | 70 |  |
+| 2026-12-10 18:40:12 | [shibisty/grapesjs-sidebar-tools](https://jsr.io/shibisty/grapesjs-sidebar-tools) | 2.5.0 | 70 |  |
 
 ## Data source
 
