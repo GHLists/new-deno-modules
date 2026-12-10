@@ -13,19 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 19:18 UTC
+## Latest list — 2026-12-10 20:21 UTC
 
-New modules created between 2026-12-10 18:21 UTC and 2026-12-10 19:18 UTC.
+New modules created between 2026-12-10 19:18 UTC and 2026-12-10 20:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-10T19-18-42-604871Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-10T20-21-12-839122Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 18:27:30 | [shibisty/grapesjs-fonts](https://jsr.io/shibisty/grapesjs-fonts) | 0.3.1 | 29 |  |
-| 2026-12-10 18:29:34 | [shibisty/grapesjs-plugins-manager](https://jsr.io/shibisty/grapesjs-plugins-manager) | 1.1.1 | 47 |  |
-| 2026-12-10 18:32:25 | [shibisty/grapesjs-export-jsx](https://jsr.io/shibisty/grapesjs-export-jsx) | 1.1.1 | 70 |  |
-| 2026-12-10 18:37:46 | [shibisty/grapesjs-blueprints](https://jsr.io/shibisty/grapesjs-blueprints) | 0.6.0 | 70 |  |
-| 2026-12-10 18:40:12 | [shibisty/grapesjs-sidebar-tools](https://jsr.io/shibisty/grapesjs-sidebar-tools) | 2.5.0 | 70 |  |
+| 2026-12-10 19:20:13 | [shibisty/grapesjs-forms](https://jsr.io/shibisty/grapesjs-forms) | 0.2.0 | 35 |  |
+| 2026-12-10 19:22:29 | [shibisty/grapesjs-site-pages](https://jsr.io/shibisty/grapesjs-site-pages) | 2.16.0 | 41 |  |
+| 2026-12-10 19:26:37 | [shibisty/grapesjs-storage](https://jsr.io/shibisty/grapesjs-storage) | 1.6.0 | 47 |  |
 
 ## Data source
 
