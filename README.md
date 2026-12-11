@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 17:22 UTC
+## Latest list — 2026-12-11 22:21 UTC
 
-New modules created between 2026-12-11 16:21 UTC and 2026-12-11 17:22 UTC.
+New modules created between 2026-12-11 21:20 UTC and 2026-12-11 22:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-11T17-22-32-808528Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-11T22-21-37-957173Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 17:12:42 | [arma/semver](https://jsr.io/arma/semver) | 1.0.1 | 100 | A parser for semver strings. |
+| 2026-12-11 22:02:43 | [togos/s38s15](https://jsr.io/togos/s38s15) | 0.0.16 | 41 |  |
 
 ## Data source
 
