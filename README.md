@@ -13,17 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 20:21 UTC
+## Latest list — 2026-12-11 15:20 UTC
 
-New modules created between 2026-12-10 19:18 UTC and 2026-12-10 20:21 UTC.
+New modules created between 2026-12-11 14:19 UTC and 2026-12-11 15:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-10T20-21-12-839122Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-11T15-20-05-738229Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 19:20:13 | [shibisty/grapesjs-forms](https://jsr.io/shibisty/grapesjs-forms) | 0.2.0 | 35 |  |
-| 2026-12-10 19:22:29 | [shibisty/grapesjs-site-pages](https://jsr.io/shibisty/grapesjs-site-pages) | 2.16.0 | 41 |  |
-| 2026-12-10 19:26:37 | [shibisty/grapesjs-storage](https://jsr.io/shibisty/grapesjs-storage) | 1.6.0 | 47 |  |
+| 2026-12-11 14:52:27 | [chessmovecalc/game-end-state](https://jsr.io/chessmovecalc/game-end-state) | 0.1.1 | 82 |  |
 
 ## Data source
 
