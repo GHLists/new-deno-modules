@@ -1,0 +1,3 @@
+created_at,package,version,score,description
+2026-12-12T15:22:27.949363Z,everfetch/sdk,,,"Read the public Everfetch price list, estimate tab time costs and calculate time budgets using exact integer arithmetic. Supports Node.js 20+."
+2026-12-12T15:57:02.13402Z,everfetch/mcp,,,Read-only MCP tools for Everfetch pricing. Estimate browser time costs and calculate how many tab-seconds fit a budget. Supports Node.js 20+.

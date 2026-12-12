@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 14:19 UTC
+## Latest list — 2026-12-12 16:21 UTC
 
-New modules created between 2026-12-12 13:20 UTC and 2026-12-12 14:19 UTC.
+New modules created between 2026-12-12 15:20 UTC and 2026-12-12 16:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-12T14-19-33-180401Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-12T16-21-24-713319Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 13:34:24 | [anorebel/pi-ano-memory](https://jsr.io/anorebel/pi-ano-memory) | 0.9.0 | 58 |  |
+| 2026-12-12 15:22:27 | [everfetch/sdk](https://jsr.io/everfetch/sdk) |  |  | Read the public Everfetch price list, estimate tab time costs and calculate tim… |
+| 2026-12-12 15:57:02 | [everfetch/mcp](https://jsr.io/everfetch/mcp) |  |  | Read-only MCP tools for Everfetch pricing. Estimate browser time costs and calc… |
 
 ## Data source
 
