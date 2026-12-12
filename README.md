@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 23:21 UTC
+## Latest list — 2026-12-12 14:19 UTC
 
-New modules created between 2026-12-11 22:21 UTC and 2026-12-11 23:21 UTC.
+New modules created between 2026-12-12 13:20 UTC and 2026-12-12 14:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-11T23-21-05-209792Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-12T14-19-33-180401Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 22:50:50 | [omnipin/filebase-upload](https://jsr.io/omnipin/filebase-upload) | 1.2.0 | 58 |  |
+| 2026-12-12 13:34:24 | [anorebel/pi-ano-memory](https://jsr.io/anorebel/pi-ano-memory) | 0.9.0 | 58 |  |
 
 ## Data source
 
