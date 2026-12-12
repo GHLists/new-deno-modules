@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 22:21 UTC
+## Latest list — 2026-12-12 23:21 UTC
 
-New modules created between 2026-12-12 21:20 UTC and 2026-12-12 22:21 UTC.
+New modules created between 2026-12-12 22:21 UTC and 2026-12-12 23:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-12T22-21-43-244415Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-12T23-21-49-471138Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 21:40:17 | [codeinsyt/notify](https://jsr.io/codeinsyt/notify) | 0.1.0 | 70 |  |
-| 2026-12-12 22:16:36 | [yrrrrrf/xolo](https://jsr.io/yrrrrrf/xolo) | 0.0.1 | 52 |  |
+| 2026-12-12 22:38:54 | [imagescript/barcode](https://jsr.io/imagescript/barcode) | 0.1.1 | 100 | 1D and 2D barcodes (QR, Data Matrix, Aztec, PDF417, EAN, Code 128, ...) as Imag… |
 
 ## Data source
 

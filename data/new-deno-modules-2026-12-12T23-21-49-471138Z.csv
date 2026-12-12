@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-12T22:38:54.631951Z,imagescript/barcode,0.1.1,100,"1D and 2D barcodes (QR, Data Matrix, Aztec, PDF417, EAN, Code 128, ...) as ImageScript images. Pixel-perfect, plain JavaScript, runs in Node, Deno, Bun and browsers."
