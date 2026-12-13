@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 04:22 UTC
+## Latest list — 2026-12-13 06:19 UTC
 
-New modules created between 2026-12-13 03:21 UTC and 2026-12-13 04:22 UTC.
+New modules created between 2026-12-13 05:22 UTC and 2026-12-13 06:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-13T04-22-21-11866Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-13T06-19-48-170025Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 03:39:08 | [bailey3039/csv-cleaner-lite](https://jsr.io/bailey3039/csv-cleaner-lite) | 0.1.0 | 88 |  |
+| 2026-12-13 06:01:03 | [devs-you/mcp](https://jsr.io/devs-you/mcp) | 0.1.2 | 88 |  |
+| 2026-12-13 06:05:36 | [vidimus/mcp-solidcraft](https://jsr.io/vidimus/mcp-solidcraft) | 0.1.0 | 82 | Deterministic headless SolidCraft B-rep parametric CAD MCP server (SolidCore /… |
 
 ## Data source
 
