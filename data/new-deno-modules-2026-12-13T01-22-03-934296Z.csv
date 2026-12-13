@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-13T00:58:31.461373Z,vidimus/mcp-sdf,0.1.0,76,"Deterministic headless SDF & TPMS implicit geometry MCP server (powered by Rust fidget) with STL/CAS export, drone dampers, graded lattices, mcpview.model/1 contracts, documentation resources, and @mcpview Level-2 widgets."
