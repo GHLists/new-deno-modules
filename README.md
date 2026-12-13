@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 01:22 UTC
+## Latest list — 2026-12-13 04:22 UTC
 
-New modules created between 2026-12-13 00:19 UTC and 2026-12-13 01:22 UTC.
+New modules created between 2026-12-13 03:21 UTC and 2026-12-13 04:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-13T01-22-03-934296Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-13T04-22-21-11866Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 00:58:31 | [vidimus/mcp-sdf](https://jsr.io/vidimus/mcp-sdf) | 0.1.0 | 76 | Deterministic headless SDF & TPMS implicit geometry MCP server (powered by Rust… |
+| 2026-12-13 03:39:08 | [bailey3039/csv-cleaner-lite](https://jsr.io/bailey3039/csv-cleaner-lite) | 0.1.0 | 88 |  |
 
 ## Data source
 
