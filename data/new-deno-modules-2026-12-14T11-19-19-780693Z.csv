@@ -1,0 +1,6 @@
+created_at,package,version,score,description
+2026-12-14T10:48:56.884545Z,zuke/astro,1.0.0,100,"Typed Astro CLI task wrappers for Zuke builds — dev, build, preview, check, sync, add and info via an injection-free settings-lambda API."
+2026-12-14T11:16:34.68876Z,vidimus/cli,0.1.0,52,"Vidimus Bridge — Zero-Docker local engineering runtime, hybrid Local/Cloud Code Mode MCP, and local file bridge."
+2026-12-14T11:16:40.302577Z,vidimus/mcp-lca,0.1.0,70,"Deterministic ISO 14040 Product Carbon Footprint (PCF), EU CBAM, RoHS 3 / REACH SVHC / PFAS / 3TG CMRT compliance, and EU ESPR Digital Product Passport & EN 45554 Repairability MCP server with @mcpview@2.0 widgets."
+2026-12-14T11:17:02.08681Z,vidimus/mcp-battery,0.1.0,82,"Electrochemical-thermal battery pack sizing, PyBaMM SPMe/DFN & coupled 2-RC Thevenin drive-cycle simulation, and thermal-runaway barrier verification MCP server with @mcpview@2.0 widgets."
+2026-12-14T11:17:47.873049Z,vidimus/mcp-fluids-1d,0.1.0,70,"Deterministic 1D thermo-hydraulic pipe network, pump NPSH/BEP, epsilon-NTU heat exchanger, and cold-plate liquid cooling MCP server with @mcpview@2.0 widgets."
