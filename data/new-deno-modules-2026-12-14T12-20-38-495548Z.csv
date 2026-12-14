@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-14T11:24:56.370101Z,vidimus/mcp-si-pi,0.1.0,64,"Deterministic High-Speed PCB Signal Integrity, PDN Power Integrity (MLCC DC-Bias Derating & IPC-2152 Via IR-Drop), and WBG GaN/SiC Gate-Drive Ringing MCP server with @mcpview@2.0 widgets."

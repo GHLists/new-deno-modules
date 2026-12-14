@@ -13,19 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 11:19 UTC
+## Latest list — 2026-12-14 12:20 UTC
 
-New modules created between 2026-12-14 10:19 UTC and 2026-12-14 11:19 UTC.
+New modules created between 2026-12-14 11:19 UTC and 2026-12-14 12:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-14T11-19-19-780693Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-14T12-20-38-495548Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 10:48:56 | [zuke/astro](https://jsr.io/zuke/astro) | 1.0.0 | 100 | Typed Astro CLI task wrappers for Zuke builds — dev, build, preview, check, syn… |
-| 2026-12-14 11:16:34 | [vidimus/cli](https://jsr.io/vidimus/cli) | 0.1.0 | 52 | Vidimus Bridge — Zero-Docker local engineering runtime, hybrid Local/Cloud Code… |
-| 2026-12-14 11:16:40 | [vidimus/mcp-lca](https://jsr.io/vidimus/mcp-lca) | 0.1.0 | 70 | Deterministic ISO 14040 Product Carbon Footprint (PCF), EU CBAM, RoHS 3 / REACH… |
-| 2026-12-14 11:17:02 | [vidimus/mcp-battery](https://jsr.io/vidimus/mcp-battery) | 0.1.0 | 82 | Electrochemical-thermal battery pack sizing, PyBaMM SPMe/DFN & coupled 2-RC The… |
-| 2026-12-14 11:17:47 | [vidimus/mcp-fluids-1d](https://jsr.io/vidimus/mcp-fluids-1d) | 0.1.0 | 70 | Deterministic 1D thermo-hydraulic pipe network, pump NPSH/BEP, epsilon-NTU heat… |
+| 2026-12-14 11:24:56 | [vidimus/mcp-si-pi](https://jsr.io/vidimus/mcp-si-pi) | 0.1.0 | 64 | Deterministic High-Speed PCB Signal Integrity, PDN Power Integrity (MLCC DC-Bia… |
 
 ## Data source
 
