@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 12:20 UTC
+## Latest list — 2026-12-14 15:19 UTC
 
-New modules created between 2026-12-14 11:19 UTC and 2026-12-14 12:20 UTC.
+New modules created between 2026-12-14 14:19 UTC and 2026-12-14 15:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-14T12-20-38-495548Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-14T15-19-18-893051Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 11:24:56 | [vidimus/mcp-si-pi](https://jsr.io/vidimus/mcp-si-pi) | 0.1.0 | 64 | Deterministic High-Speed PCB Signal Integrity, PDN Power Integrity (MLCC DC-Bia… |
+| 2026-12-14 15:16:14 | [vidimus/mcp-robotics-sim](https://jsr.io/vidimus/mcp-robotics-sim) | 0.1.0 | 52 | Articulated robotics URDF inertial/RNEA/CRBA dynamics (Pinocchio + Featherstone… |
+| 2026-12-14 15:18:24 | [vidimus/mcp-rotordynamics](https://jsr.io/vidimus/mcp-rotordynamics) | 0.1.0 | 64 | Deterministic 4-DOF/node Timoshenko beam FE rotordynamics (Campbell whirl diagr… |
 
 ## Data source
 

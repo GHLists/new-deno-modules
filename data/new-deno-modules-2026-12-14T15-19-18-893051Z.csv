@@ -1,0 +1,3 @@
+created_at,package,version,score,description
+2026-12-14T15:16:14.849865Z,vidimus/mcp-robotics-sim,0.1.0,52,"Articulated robotics URDF inertial/RNEA/CRBA dynamics (Pinocchio + Featherstone TS), BLDC/QDD/harmonic actuator drivetrain sizing, and 3D multi-sensor FOV occlusion & stereo precision audit MCP server with @mcpview@2.1 widgets."
+2026-12-14T15:18:24.274632Z,vidimus/mcp-rotordynamics,0.1.0,64,"Deterministic 4-DOF/node Timoshenko beam FE rotordynamics (Campbell whirl diagram, API 617 separation margin & log decrement, ISO 1940-1 synchronous unbalance Bode response, and multi-inertia torsional interference) MCP server with @mcpview@2.1..."
