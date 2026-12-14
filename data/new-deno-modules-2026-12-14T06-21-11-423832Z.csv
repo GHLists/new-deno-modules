@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-14T05:50:55.907134Z,vidimus/mcp-rhino,0.1.0,64,"Rhino 8 & Grasshopper BYOL MCP server (local 90-day evaluation & multi-tenant Rhino.Compute HTTPS) with offline .ghx parser, @mcpview/compose interactive widgets, and mcpview.model/1 physical I/O."

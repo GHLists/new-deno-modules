@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 22:20 UTC
+## Latest list — 2026-12-14 06:21 UTC
 
-New modules created between 2026-12-13 21:19 UTC and 2026-12-13 22:20 UTC.
+New modules created between 2026-12-14 05:20 UTC and 2026-12-14 06:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-13T22-20-35-445579Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-14T06-21-11-423832Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 22:04:27 | [sendgong/sdk](https://jsr.io/sendgong/sdk) | 0.5.0 | 70 |  |
+| 2026-12-14 05:50:55 | [vidimus/mcp-rhino](https://jsr.io/vidimus/mcp-rhino) | 0.1.0 | 64 | Rhino 8 & Grasshopper BYOL MCP server (local 90-day evaluation & multi-tenant R… |
 
 ## Data source
 
