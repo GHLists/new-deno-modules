@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 09:21 UTC
+## Latest list — 2026-12-15 10:21 UTC
 
-New modules created between 2026-12-15 08:21 UTC and 2026-12-15 09:21 UTC.
+New modules created between 2026-12-15 09:21 UTC and 2026-12-15 10:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-15T09-21-31-5815Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-15T10-21-57-604994Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 08:23:35 | [goalprior/math](https://jsr.io/goalprior/math) | 2.2.0 | 100 | Zero-dependency football probability math kernel & client: 16x16 Dixon-Coles ma… |
-| 2026-12-15 09:12:57 | [nullradix/kubo-rpc](https://jsr.io/nullradix/kubo-rpc) | 0.1.0 | 82 |  |
+| 2026-12-15 09:53:53 | [zuccadev-labs/syncbin-ffi](https://jsr.io/zuccadev-labs/syncbin-ffi) | 0.3.1 | 94 | Deno binding for syncbin engine features: load any syncbin.ffi/1 library, verif… |
 
 ## Data source
 
