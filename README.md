@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 17:19 UTC
+## Latest list — 2026-12-15 20:21 UTC
 
-New modules created between 2026-12-15 16:20 UTC and 2026-12-15 17:19 UTC.
+New modules created between 2026-12-15 19:19 UTC and 2026-12-15 20:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-15T17-19-41-14202Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-15T20-21-26-146655Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 16:33:49 | [tiksave/api](https://jsr.io/tiksave/api) | 0.1.2 | 29 |  |
+| 2026-12-15 19:56:28 | [zekke15/simple-algorithm-tools](https://jsr.io/zekke15/simple-algorithm-tools) | 1.0.0 | 82 |  |
 
 ## Data source
 
