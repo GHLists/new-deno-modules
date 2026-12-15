@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 10:21 UTC
+## Latest list — 2026-12-15 13:22 UTC
 
-New modules created between 2026-12-15 09:21 UTC and 2026-12-15 10:21 UTC.
+New modules created between 2026-12-15 12:19 UTC and 2026-12-15 13:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-15T10-21-57-604994Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-15T13-22-33-716603Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 09:53:53 | [zuccadev-labs/syncbin-ffi](https://jsr.io/zuccadev-labs/syncbin-ffi) | 0.3.1 | 94 | Deno binding for syncbin engine features: load any syncbin.ffi/1 library, verif… |
+| 2026-12-15 12:51:09 | [lux/luxscript](https://jsr.io/lux/luxscript) | 1.0.1 | 88 | possibly the most minimal SSG out there. |
 
 ## Data source
 
