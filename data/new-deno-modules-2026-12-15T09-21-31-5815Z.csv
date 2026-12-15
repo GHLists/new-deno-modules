@@ -1,0 +1,3 @@
+created_at,package,version,score,description
+2026-12-15T08:23:35.713533Z,goalprior/math,2.2.0,100,"Zero-dependency football probability math kernel & client: 16x16 Dixon-Coles matrix, 5-method Shin (1993) de-vig solver, 2D Newton implied-lambda & FPL Clean Sheet % solver, and GoalPrior API client."
+2026-12-15T09:12:57.676163Z,nullradix/kubo-rpc,0.1.0,82,

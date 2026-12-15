@@ -13,17 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:22 UTC
+## Latest list — 2026-12-15 09:21 UTC
 
-New modules created between 2026-12-15 01:19 UTC and 2026-12-15 02:22 UTC.
+New modules created between 2026-12-15 08:21 UTC and 2026-12-15 09:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-15T02-22-00-766755Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-15T09-21-31-5815Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 01:24:57 | [vidimus/mcp-mesh-mold](https://jsr.io/vidimus/mcp-mesh-mold) | 0.1.0 | 64 | Deterministic Cross-WLF injection mold filling, weld-line, 1D Fourier cooling,… |
-| 2026-12-15 01:27:38 | [netscript/sms](https://jsr.io/netscript/sms) |  |  |  |
-| 2026-12-15 01:34:38 | [vidimus/mcp-code-aster](https://jsr.io/vidimus/mcp-code-aster) | 0.1.0 | 58 | Thermo-elasto-plastic weldment distortion & IP65/EMI gasket sealing flatness, A… |
+| 2026-12-15 08:23:35 | [goalprior/math](https://jsr.io/goalprior/math) | 2.2.0 | 100 | Zero-dependency football probability math kernel & client: 16x16 Dixon-Coles ma… |
+| 2026-12-15 09:12:57 | [nullradix/kubo-rpc](https://jsr.io/nullradix/kubo-rpc) | 0.1.0 | 82 |  |
 
 ## Data source
 
