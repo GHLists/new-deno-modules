@@ -13,15 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 18:21 UTC
+## Latest list — 2026-12-15 02:22 UTC
 
-New modules created between 2026-12-14 17:19 UTC and 2026-12-14 18:21 UTC.
+New modules created between 2026-12-15 01:19 UTC and 2026-12-15 02:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-14T18-21-52-236241Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-15T02-22-00-766755Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 17:34:03 | [vizmaster/people](https://jsr.io/vizmaster/people) | 0.1.2 | 76 |  |
+| 2026-12-15 01:24:57 | [vidimus/mcp-mesh-mold](https://jsr.io/vidimus/mcp-mesh-mold) | 0.1.0 | 64 | Deterministic Cross-WLF injection mold filling, weld-line, 1D Fourier cooling,… |
+| 2026-12-15 01:27:38 | [netscript/sms](https://jsr.io/netscript/sms) |  |  |  |
+| 2026-12-15 01:34:38 | [vidimus/mcp-code-aster](https://jsr.io/vidimus/mcp-code-aster) | 0.1.0 | 58 | Thermo-elasto-plastic weldment distortion & IP65/EMI gasket sealing flatness, A… |
 
 ## Data source
 

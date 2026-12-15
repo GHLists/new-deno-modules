@@ -1,0 +1,4 @@
+created_at,package,version,score,description
+2026-12-15T01:24:57.786858Z,vidimus/mcp-mesh-mold,0.1.0,64,"Deterministic Cross-WLF injection mold filling, weld-line, 1D Fourier cooling, anisotropic fiber warpage, SLM conformal cooling channel optimization, and topology-optimization STL/OBJ mesh-to-watertight-STEP NURBS rebuild MCP server with..."
+2026-12-15T01:27:38.639394Z,netscript/sms,,,
+2026-12-15T01:34:38.026686Z,vidimus/mcp-code-aster,0.1.0,58,"Thermo-elasto-plastic weldment distortion & IP65/EMI gasket sealing flatness, ASME PCC-1 / EN 1591 bolted flange hysteresis, nonlinear cantilever snap-fit & hyperelastic elastomer contact, and EDF Code_Aster .comm generator + optional fail-closed..."
