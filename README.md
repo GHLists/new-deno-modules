@@ -13,19 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 14:20 UTC
+## Latest list — 2026-12-16 16:22 UTC
 
-New modules created between 2026-12-16 13:22 UTC and 2026-12-16 14:20 UTC.
+New modules created between 2026-12-16 15:19 UTC and 2026-12-16 16:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-16T14-20-26-358103Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-16T16-22-00-529288Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 13:37:21 | [sunrain113/webaudio-diagnostics-snippets](https://jsr.io/sunrain113/webaudio-diagnostics-snippets) | 1.3.0 | 76 |  |
-| 2026-12-16 13:42:08 | [sunrain113/minecraft-trivia-bot-engine](https://jsr.io/sunrain113/minecraft-trivia-bot-engine) | 1.2.0 | 47 |  |
-| 2026-12-16 13:42:26 | [sunrain113/rarity-trivia-scorer-js](https://jsr.io/sunrain113/rarity-trivia-scorer-js) | 1.0.0 | 70 |  |
-| 2026-12-16 13:44:18 | [sunrain113/advent-ics-midnight-js](https://jsr.io/sunrain113/advent-ics-midnight-js) | 1.2.0 | 70 |  |
-| 2026-12-16 13:44:39 | [sunrain113/vanilla-js-calendar-story-snippets](https://jsr.io/sunrain113/vanilla-js-calendar-story-snippets) | 1.2.0 | 52 |  |
+| 2026-12-16 15:24:59 | [yaks/cloudflare](https://jsr.io/yaks/cloudflare) | 0.2.43 | 94 | Cloudflare's account API, its registrar, analytics, Workers Builds deploy hooks… |
 
 ## Data source
 

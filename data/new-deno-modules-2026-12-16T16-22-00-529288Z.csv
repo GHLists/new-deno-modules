@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-16T15:24:59.43662Z,yaks/cloudflare,0.2.43,94,"Cloudflare's account API, its registrar, analytics, Workers Builds deploy hooks and the pinned wrangler, as every Worker door and the box's admin share them."
