@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-16T11:37:51.680578Z,xtarwall/xwatch,0.2.3,94,"Open-source app security check for your code and every change: a CLI, a CI step, and an MCP server for any coding agent. Alerts only on a finding a test reproduced. Run it with npx -y @xtarwall/xwatch. AGPL-3.0."
