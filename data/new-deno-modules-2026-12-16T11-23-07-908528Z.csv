@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-16T10:47:17.034312Z,xtarwall/xdefend,0.1.2,82,"In-app request guard and decoys for JavaScript servers: Express-style middleware, Cloudflare Workers, or decide() in any framework. Blocks known attacks, catches SSRF and secret-file probes, plants canary keys. No dependencies, no network code."

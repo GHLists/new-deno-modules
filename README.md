@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 09:21 UTC
+## Latest list — 2026-12-16 11:23 UTC
 
-New modules created between 2026-12-16 08:19 UTC and 2026-12-16 09:21 UTC.
+New modules created between 2026-12-16 10:21 UTC and 2026-12-16 11:23 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-16T09-21-02-559373Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-16T11-23-07-908528Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 09:03:58 | [caibaoct/mcp](https://jsr.io/caibaoct/mcp) | 9.0.0 | 82 |  |
+| 2026-12-16 10:47:17 | [xtarwall/xdefend](https://jsr.io/xtarwall/xdefend) | 0.1.2 | 82 | In-app request guard and decoys for JavaScript servers: Express-style middlewar… |
 
 ## Data source
 
