@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 22:22 UTC
+## Latest list — 2026-12-17 09:19 UTC
 
-New modules created between 2026-12-16 21:21 UTC and 2026-12-16 22:22 UTC.
+New modules created between 2026-12-17 08:19 UTC and 2026-12-17 09:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-16T22-22-39-549942Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-17T09-19-10-116112Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 21:27:08 | [bethelmind/b2b-email-verify](https://jsr.io/bethelmind/b2b-email-verify) | 1.0.0 | 58 |  |
-| 2026-12-16 21:41:36 | [bethelmind/web-to-md](https://jsr.io/bethelmind/web-to-md) | 1.0.0 | 35 |  |
+| 2026-12-17 08:34:19 | [nanoa1/heat](https://jsr.io/nanoa1/heat) | 3.5.1 | 11 |  |
 
 ## Data source
 
