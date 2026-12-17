@@ -1,0 +1,5 @@
+created_at,package,version,score,description
+2026-12-17T16:43:59.366078Z,denext/lean,0.1.0,94,"Opt-in Lean 4 formal verification for Denext apps: verified security, auth, billing, and MVU kernels with #print axioms auditing, codegen, and worker/FFI runtimes."
+2026-12-17T16:44:07.836469Z,denext/skia,0.1.0,100,"GPU-accelerated Skia graphics, charts, interactive widgets, and server-side PNG/OG rendering for Denext, powered by CanvasKit WASM and react-skia-pack"
+2026-12-17T16:44:14.527377Z,denext/supabase,0.1.0,100,"First-class Supabase client & cookie-backed SSR auth for Denext, powered by Brainwires rust-supabase-client WASM."
+2026-12-17T16:52:51.372451Z,o-industrial/packs,,,Packs
