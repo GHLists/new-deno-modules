@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 10:22 UTC
+## Latest list — 2026-12-17 11:19 UTC
 
-New modules created between 2026-12-17 09:19 UTC and 2026-12-17 10:22 UTC.
+New modules created between 2026-12-17 10:22 UTC and 2026-12-17 11:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-17T10-22-24-771529Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-17T11-19-54-620093Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 10:05:02 | [lyricvideomaker/lrc](https://jsr.io/lyricvideomaker/lrc) | 1.0.0 | 82 |  |
+| 2026-12-17 11:04:45 | [renginsrs/renginsrs-js](https://jsr.io/renginsrs/renginsrs-js) | 0.1.0 | 47 | Typed, zero-dependency SDK and CLI for rEngin SRS (Registry Engine + rEngin Por… |
 
 ## Data source
 
