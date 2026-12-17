@@ -13,18 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 17:19 UTC
+## Latest list — 2026-12-17 18:21 UTC
 
-New modules created between 2026-12-17 16:23 UTC and 2026-12-17 17:19 UTC.
+New modules created between 2026-12-17 17:19 UTC and 2026-12-17 18:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-17T17-19-06-182783Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-17T18-21-43-334085Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 16:43:59 | [denext/lean](https://jsr.io/denext/lean) | 0.1.0 | 94 | Opt-in Lean 4 formal verification for Denext apps: verified security, auth, bil… |
-| 2026-12-17 16:44:07 | [denext/skia](https://jsr.io/denext/skia) | 0.1.0 | 100 | GPU-accelerated Skia graphics, charts, interactive widgets, and server-side PNG… |
-| 2026-12-17 16:44:14 | [denext/supabase](https://jsr.io/denext/supabase) | 0.1.0 | 100 | First-class Supabase client & cookie-backed SSR auth for Denext, powered by Bra… |
-| 2026-12-17 16:52:51 | [o-industrial/packs](https://jsr.io/o-industrial/packs) |  |  | Packs |
+| 2026-12-17 17:58:14 | [milecrest/komodo-toolkit](https://jsr.io/milecrest/komodo-toolkit) |  |  |  |
 
 ## Data source
 

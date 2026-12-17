@@ -4,11 +4,11 @@
     "path": "data/deno-modules-baseline.txt.lzma"
   },
   "list": {
-    "count": 4,
-    "from": "2026-12-17T16:23:04.805421Z",
-    "path": "data/new-deno-modules-2026-12-17T17-19-06-182783Z.csv",
-    "to": "2026-12-17T17:19:06.182783Z"
+    "count": 1,
+    "from": "2026-12-17T17:19:06.182783Z",
+    "path": "data/new-deno-modules-2026-12-17T18-21-43-334085Z.csv",
+    "to": "2026-12-17T18:21:43.334085Z"
   },
   "source_truncated": false,
-  "window": "2026-12-17T17:19:06.182783Z"
+  "window": "2026-12-17T18:21:43.334085Z"
 }
