@@ -13,15 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 18:21 UTC
+## Latest list — 2026-12-17 21:21 UTC
 
-New modules created between 2026-12-17 17:19 UTC and 2026-12-17 18:21 UTC.
+New modules created between 2026-12-17 20:22 UTC and 2026-12-17 21:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-17T18-21-43-334085Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-17T21-21-42-741291Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 17:58:14 | [milecrest/komodo-toolkit](https://jsr.io/milecrest/komodo-toolkit) |  |  |  |
+| 2026-12-17 20:34:38 | [bates-solutions/content-lambda](https://jsr.io/bates-solutions/content-lambda) | 0.1.0 | 82 |  |
+| 2026-12-17 20:42:10 | [bates-solutions/content-seo](https://jsr.io/bates-solutions/content-seo) | 0.3.0 | 88 |  |
+| 2026-12-17 20:42:26 | [bates-solutions/content-tiptap](https://jsr.io/bates-solutions/content-tiptap) | 0.1.0 | 82 |  |
 
 ## Data source
 
