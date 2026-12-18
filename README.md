@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 09:20 UTC
+## Latest list — 2026-12-18 11:21 UTC
 
-New modules created between 2026-12-18 08:21 UTC and 2026-12-18 09:20 UTC.
+New modules created between 2026-12-18 10:22 UTC and 2026-12-18 11:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-18T09-20-08-690162Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-18T11-21-25-999853Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 09:09:14 | [over-over-steak/simple-algorithm-tools](https://jsr.io/over-over-steak/simple-algorithm-tools) | 1.0.0 | 82 |  |
+| 2026-12-18 10:42:09 | [cis/tsx-web](https://jsr.io/cis/tsx-web) | 0.1.0 | 94 | 🌐 Websites in HTML, CSS, TypeScript and Preact. ⚡No build step. |
 
 ## Data source
 
