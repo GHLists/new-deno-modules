@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:20 UTC
+## Latest list — 2026-12-18 19:22 UTC
 
-New modules created between 2026-12-18 17:20 UTC and 2026-12-18 18:20 UTC.
+New modules created between 2026-12-18 18:20 UTC and 2026-12-18 19:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-18T18-20-32-629492Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-18T19-22-18-972655Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 17:46:33 | [clmrb/llm-registry](https://jsr.io/clmrb/llm-registry) | 0.1.1 | 82 |  |
+| 2026-12-18 19:13:06 | [watchdogio/javascript](https://jsr.io/watchdogio/javascript) | 0.1.1 | 82 |  |
+| 2026-12-18 19:14:33 | [watchdogio/typescript](https://jsr.io/watchdogio/typescript) | 0.1.1 | 82 |  |
 
 ## Data source
 
