@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 12:19 UTC
+## Latest list — 2026-12-18 18:20 UTC
 
-New modules created between 2026-12-18 11:21 UTC and 2026-12-18 12:19 UTC.
+New modules created between 2026-12-18 17:20 UTC and 2026-12-18 18:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-18T12-19-52-666659Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-18T18-20-32-629492Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 11:50:29 | [nc-ai/techai](https://jsr.io/nc-ai/techai) | 0.1.0 | 76 | AI toolkit and utilities by NC-AI for building smart applications. |
+| 2026-12-18 17:46:33 | [clmrb/llm-registry](https://jsr.io/clmrb/llm-registry) | 0.1.1 | 82 |  |
 
 ## Data source
 
