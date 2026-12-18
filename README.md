@@ -13,17 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 21:21 UTC
+## Latest list — 2026-12-18 02:20 UTC
 
-New modules created between 2026-12-17 20:22 UTC and 2026-12-17 21:21 UTC.
+New modules created between 2026-12-18 01:21 UTC and 2026-12-18 02:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-17T21-21-42-741291Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-18T02-20-25-10587Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 20:34:38 | [bates-solutions/content-lambda](https://jsr.io/bates-solutions/content-lambda) | 0.1.0 | 82 |  |
-| 2026-12-17 20:42:10 | [bates-solutions/content-seo](https://jsr.io/bates-solutions/content-seo) | 0.3.0 | 88 |  |
-| 2026-12-17 20:42:26 | [bates-solutions/content-tiptap](https://jsr.io/bates-solutions/content-tiptap) | 0.1.0 | 82 |  |
+| 2026-12-18 01:45:50 | [solid-primitives/collections](https://jsr.io/solid-primitives/collections) | 0.1.0 | 70 |  |
+| 2026-12-18 01:45:56 | [solid-primitives/post-message](https://jsr.io/solid-primitives/post-message) | 0.1.0 | 64 |  |
+| 2026-12-18 01:46:05 | [solid-primitives/floating](https://jsr.io/solid-primitives/floating) | 0.1.1 | 64 |  |
+| 2026-12-18 01:46:12 | [solid-primitives/dismissable](https://jsr.io/solid-primitives/dismissable) | 0.1.0 | 82 |  |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,score,description
+2026-12-18T01:45:50.719779Z,solid-primitives/collections,0.1.0,70,
+2026-12-18T01:45:56.093694Z,solid-primitives/post-message,0.1.0,64,
+2026-12-18T01:46:05.607937Z,solid-primitives/floating,0.1.1,64,
+2026-12-18T01:46:12.813043Z,solid-primitives/dismissable,0.1.0,82,
