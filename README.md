@@ -13,15 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:20 UTC
+## Latest list — 2026-12-19 04:21 UTC
 
-New modules created between 2026-12-19 02:19 UTC and 2026-12-19 03:20 UTC.
+New modules created between 2026-12-19 03:20 UTC and 2026-12-19 04:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-19T03-20-09-63608Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-19T04-21-41-052336Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 02:24:54 | [sherotree/block-puzzle-torture](https://jsr.io/sherotree/block-puzzle-torture) | 0.1.0 | 76 |  |
+| 2026-12-19 04:13:25 | [vyaz/renderer](https://jsr.io/vyaz/renderer) | 0.8.0 | 70 |  |
+| 2026-12-19 04:13:29 | [vyaz/core](https://jsr.io/vyaz/core) | 0.8.0 | 82 |  |
+| 2026-12-19 04:13:33 | [vyaz/converters](https://jsr.io/vyaz/converters) | 0.8.0 | 76 |  |
 
 ## Data source
 
