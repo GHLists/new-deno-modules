@@ -13,17 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 04:21 UTC
+## Latest list — 2026-12-19 15:19 UTC
 
-New modules created between 2026-12-19 03:20 UTC and 2026-12-19 04:21 UTC.
+New modules created between 2026-12-19 14:20 UTC and 2026-12-19 15:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-19T04-21-41-052336Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-19T15-19-24-099374Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 04:13:25 | [vyaz/renderer](https://jsr.io/vyaz/renderer) | 0.8.0 | 70 |  |
-| 2026-12-19 04:13:29 | [vyaz/core](https://jsr.io/vyaz/core) | 0.8.0 | 82 |  |
-| 2026-12-19 04:13:33 | [vyaz/converters](https://jsr.io/vyaz/converters) | 0.8.0 | 76 |  |
+| 2026-12-19 14:40:12 | [json-text/json-text](https://jsr.io/json-text/json-text) | 0.0.0 | 94 | A state machine for incremental JSON processing. |
 
 ## Data source
 

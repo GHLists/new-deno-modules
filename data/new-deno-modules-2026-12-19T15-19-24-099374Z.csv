@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-19T14:40:12.704176Z,json-text/json-text,0.0.0,94,A state machine for incremental JSON processing.
