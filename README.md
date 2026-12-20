@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 09:21 UTC
+## Latest list — 2026-12-20 16:21 UTC
 
-New modules created between 2026-12-20 08:22 UTC and 2026-12-20 09:21 UTC.
+New modules created between 2026-12-20 15:22 UTC and 2026-12-20 16:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-20T09-21-03-196705Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-20T16-21-07-915842Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 09:10:39 | [ultrachrisp/canvas-kit](https://jsr.io/ultrachrisp/canvas-kit) | 0.1.0 | 100 | Zero-dependency TypeScript utilities for bare-metal HTML Canvas 2D sketches: Hi… |
+| 2026-12-20 15:24:57 | [stefanotron/business-hours](https://jsr.io/stefanotron/business-hours) | 3.0.0 | 88 |  |
+| 2026-12-20 15:42:19 | [spork-run/sdk](https://jsr.io/spork-run/sdk) | 0.2.0 | 76 | Official TypeScript & JavaScript SDK for Spork — More tools than you can shake… |
 
 ## Data source
 
