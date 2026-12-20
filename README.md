@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 01:21 UTC
+## Latest list — 2026-12-20 02:21 UTC
 
-New modules created between 2026-12-20 00:19 UTC and 2026-12-20 01:21 UTC.
+New modules created between 2026-12-20 01:21 UTC and 2026-12-20 02:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-20T01-21-30-834657Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-20T02-21-51-253623Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 00:39:50 | [vidimus/mcp-sculta](https://jsr.io/vidimus/mcp-sculta) | 0.1.0 | 82 | Deterministic headless Sculta polyhedral CAD MCP server (STEP AP214 / 3MF / STL… |
+| 2026-12-20 01:21:41 | [vidimus/mcp-opencourant](https://jsr.io/vidimus/mcp-opencourant) | 0.2.0 | 76 | Runs the OpenCourant explicit solver for drop impacts and crash absorbers (hone… |
+| 2026-12-20 02:00:28 | [kz/testing](https://jsr.io/kz/testing) | 0.0.1 | 94 | This package provides testing utilities. |
 
 ## Data source
 
