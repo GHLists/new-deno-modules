@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-20T00:39:50.649842Z,vidimus/mcp-sculta,0.1.0,82,"Deterministic headless Sculta polyhedral CAD MCP server (STEP AP214 / 3MF / STL / GLB, wall thickness, blueprint SVG) with @mcpview/compose Code Mode snippets and interactive 3D/inspect widgets."

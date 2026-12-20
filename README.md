@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 15:19 UTC
+## Latest list — 2026-12-20 01:21 UTC
 
-New modules created between 2026-12-19 14:20 UTC and 2026-12-19 15:19 UTC.
+New modules created between 2026-12-20 00:19 UTC and 2026-12-20 01:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-19T15-19-24-099374Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-20T01-21-30-834657Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 14:40:12 | [json-text/json-text](https://jsr.io/json-text/json-text) | 0.0.0 | 94 | A state machine for incremental JSON processing. |
+| 2026-12-20 00:39:50 | [vidimus/mcp-sculta](https://jsr.io/vidimus/mcp-sculta) | 0.1.0 | 82 | Deterministic headless Sculta polyhedral CAD MCP server (STEP AP214 / 3MF / STL… |
 
 ## Data source
 
