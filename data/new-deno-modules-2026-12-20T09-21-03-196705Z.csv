@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-20T09:10:39.724661Z,ultrachrisp/canvas-kit,0.1.0,100,"Zero-dependency TypeScript utilities for bare-metal HTML Canvas 2D sketches: HiDPI surfaces, SVG sprite sheets, animation loops, resize/pointer handling, theming, math, and 2D Perlin noise."
