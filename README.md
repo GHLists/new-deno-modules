@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:21 UTC
+## Latest list — 2026-12-21 06:19 UTC
 
-New modules created between 2026-12-20 15:22 UTC and 2026-12-20 16:21 UTC.
+New modules created between 2026-12-21 05:22 UTC and 2026-12-21 06:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-20T16-21-07-915842Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-21T06-19-10-531979Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 15:24:57 | [stefanotron/business-hours](https://jsr.io/stefanotron/business-hours) | 3.0.0 | 88 |  |
-| 2026-12-20 15:42:19 | [spork-run/sdk](https://jsr.io/spork-run/sdk) | 0.2.0 | 76 | Official TypeScript & JavaScript SDK for Spork — More tools than you can shake… |
+| 2026-12-21 05:28:04 | [kahvitarjous/kilohinta](https://jsr.io/kahvitarjous/kilohinta) | 1.0.0 | 88 |  |
 
 ## Data source
 
