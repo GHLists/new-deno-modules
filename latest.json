@@ -1,6 +1,6 @@
 {
   "baseline": {
-    "count": 19495,
+    "count": 19496,
     "path": "data/deno-modules-baseline.txt.lzma"
   },
   "list": {
@@ -10,5 +10,5 @@
     "to": "2026-12-21T14:22:29.447038Z"
   },
   "source_truncated": false,
-  "window": "2026-12-21T16:21:28.54301Z"
+  "window": "2026-12-21T17:19:44.025874Z"
 }
