@@ -13,18 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 14:22 UTC
+## Latest list — 2026-12-21 21:20 UTC
 
-New modules created between 2026-12-21 13:21 UTC and 2026-12-21 14:22 UTC.
+New modules created between 2026-12-21 20:21 UTC and 2026-12-21 21:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-21T14-22-29-447038Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-21T21-20-28-103339Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 13:26:13 | [resumesats/resume-evidence](https://jsr.io/resumesats/resume-evidence) | 1.0.0 | 82 |  |
-| 2026-12-21 13:35:07 | [riddlelist/answer-contracts](https://jsr.io/riddlelist/answer-contracts) | 0.1.0 | 82 |  |
-| 2026-12-21 13:38:54 | [antronic/thai-baht-text](https://jsr.io/antronic/thai-baht-text) | 2.1.0 | 82 |  |
-| 2026-12-21 14:07:59 | [veselo/client](https://jsr.io/veselo/client) | 1.0.0 | 82 |  |
+| 2026-12-21 20:35:02 | [nullradix/automerge-repo-subduction-network-libp2p](https://jsr.io/nullradix/automerge-repo-subduction-network-libp2p) | 0.1.0 | 100 | A browser-compatible libp2p network adapter for Automerge Repo Subduction |
 
 ## Data source
 
