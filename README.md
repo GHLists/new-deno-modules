@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:22 UTC
+## Latest list — 2026-12-22 23:21 UTC
 
-New modules created between 2026-12-22 15:19 UTC and 2026-12-22 16:22 UTC.
+New modules created between 2026-12-22 22:21 UTC and 2026-12-22 23:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-22T16-22-44-095524Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-22T23-21-50-695147Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 15:27:53 | [fisker/meriyah](https://jsr.io/fisker/meriyah) |  |  |  |
-| 2026-12-22 15:44:48 | [mst-mkt/tegami-jsr](https://jsr.io/mst-mkt/tegami-jsr) | 0.1.0 | 82 | Tegami plugin for publishing packages to JSR |
+| 2026-12-22 22:47:14 | [dschz/solid-cytoscape](https://jsr.io/dschz/solid-cytoscape) | 1.0.0 | 76 |  |
 
 ## Data source
 
