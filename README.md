@@ -13,15 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 07:22 UTC
+## Latest list — 2026-12-22 09:21 UTC
 
-New modules created between 2026-12-22 06:21 UTC and 2026-12-22 07:22 UTC.
+New modules created between 2026-12-22 08:19 UTC and 2026-12-22 09:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-22T07-22-48-294112Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-22T09-21-56-197027Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 06:57:44 | [tixvoy/japan-concert-venues](https://jsr.io/tixvoy/japan-concert-venues) | 1.0.0 | 88 | Typed dataset and lookup helpers for Japan 5-Dome & arena concert venues, rail… |
+| 2026-12-22 08:28:18 | [polymer-fe/emulator-updates](https://jsr.io/polymer-fe/emulator-updates) | 0.1.0 | 76 |  |
+| 2026-12-22 08:30:02 | [polymer-fe/qt-dialogs](https://jsr.io/polymer-fe/qt-dialogs) | 0.1.1 | 76 |  |
+| 2026-12-22 08:30:07 | [solidora/identifier](https://jsr.io/solidora/identifier) | 0.1.1 | 100 | Solid identifiers. Own identity. Better tests. |
+| 2026-12-22 08:40:32 | [polymer-fe/types](https://jsr.io/polymer-fe/types) | 0.1.0 | 29 |  |
 
 ## Data source
 
