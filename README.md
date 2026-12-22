@@ -13,17 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 10:23 UTC
+## Latest list — 2026-12-22 16:22 UTC
 
-New modules created between 2026-12-22 09:21 UTC and 2026-12-22 10:23 UTC.
+New modules created between 2026-12-22 15:19 UTC and 2026-12-22 16:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-22T10-23-30-2354Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-22T16-22-44-095524Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 09:41:00 | [doctor/memory](https://jsr.io/doctor/memory) | 0.0.1 | 29 |  |
-| 2026-12-22 10:07:25 | [nullradix/automerge-network-libp2p](https://jsr.io/nullradix/automerge-network-libp2p) | 0.1.0 | 100 | A browser-compatible libp2p network adapter for Automerge |
-| 2026-12-22 10:07:39 | [jund-fauz/google-apps-script-types](https://jsr.io/jund-fauz/google-apps-script-types) | 0.2.0 | 88 |  |
+| 2026-12-22 15:27:53 | [fisker/meriyah](https://jsr.io/fisker/meriyah) |  |  |  |
+| 2026-12-22 15:44:48 | [mst-mkt/tegami-jsr](https://jsr.io/mst-mkt/tegami-jsr) | 0.1.0 | 82 | Tegami plugin for publishing packages to JSR |
 
 ## Data source
 
