@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 21:20 UTC
+## Latest list — 2026-12-22 07:22 UTC
 
-New modules created between 2026-12-21 20:21 UTC and 2026-12-21 21:20 UTC.
+New modules created between 2026-12-22 06:21 UTC and 2026-12-22 07:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-21T21-20-28-103339Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-22T07-22-48-294112Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 20:35:02 | [nullradix/automerge-repo-subduction-network-libp2p](https://jsr.io/nullradix/automerge-repo-subduction-network-libp2p) | 0.1.0 | 100 | A browser-compatible libp2p network adapter for Automerge Repo Subduction |
+| 2026-12-22 06:57:44 | [tixvoy/japan-concert-venues](https://jsr.io/tixvoy/japan-concert-venues) | 1.0.0 | 88 | Typed dataset and lookup helpers for Japan 5-Dome & arena concert venues, rail… |
 
 ## Data source
 
