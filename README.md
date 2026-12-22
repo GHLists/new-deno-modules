@@ -13,18 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 09:21 UTC
+## Latest list — 2026-12-22 10:23 UTC
 
-New modules created between 2026-12-22 08:19 UTC and 2026-12-22 09:21 UTC.
+New modules created between 2026-12-22 09:21 UTC and 2026-12-22 10:23 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-22T09-21-56-197027Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-22T10-23-30-2354Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 08:28:18 | [polymer-fe/emulator-updates](https://jsr.io/polymer-fe/emulator-updates) | 0.1.0 | 76 |  |
-| 2026-12-22 08:30:02 | [polymer-fe/qt-dialogs](https://jsr.io/polymer-fe/qt-dialogs) | 0.1.1 | 76 |  |
-| 2026-12-22 08:30:07 | [solidora/identifier](https://jsr.io/solidora/identifier) | 0.1.1 | 100 | Solid identifiers. Own identity. Better tests. |
-| 2026-12-22 08:40:32 | [polymer-fe/types](https://jsr.io/polymer-fe/types) | 0.1.0 | 29 |  |
+| 2026-12-22 09:41:00 | [doctor/memory](https://jsr.io/doctor/memory) | 0.0.1 | 29 |  |
+| 2026-12-22 10:07:25 | [nullradix/automerge-network-libp2p](https://jsr.io/nullradix/automerge-network-libp2p) | 0.1.0 | 100 | A browser-compatible libp2p network adapter for Automerge |
+| 2026-12-22 10:07:39 | [jund-fauz/google-apps-script-types](https://jsr.io/jund-fauz/google-apps-script-types) | 0.2.0 | 88 |  |
 
 ## Data source
 
