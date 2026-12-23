@@ -13,15 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 06:21 UTC
+## Latest list — 2026-12-23 07:19 UTC
 
-New modules created between 2026-12-23 05:19 UTC and 2026-12-23 06:21 UTC.
+New modules created between 2026-12-23 06:21 UTC and 2026-12-23 07:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-23T06-21-03-67983Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-23T07-19-24-947846Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 05:54:41 | [zsqk/gh-activity](https://jsr.io/zsqk/gh-activity) | 0.1.0 | 58 |  |
+| 2026-12-23 06:29:46 | [okikio/sql](https://jsr.io/okikio/sql) | 0.1.3 | 82 |  |
+| 2026-12-23 06:29:49 | [okikio/streams](https://jsr.io/okikio/streams) | 0.1.4 | 82 |  |
+| 2026-12-23 06:59:38 | [musevideoai/shot-budget](https://jsr.io/musevideoai/shot-budget) | 0.1.0 | 82 |  |
 
 ## Data source
 
