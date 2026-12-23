@@ -13,16 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 13:22 UTC
+## Latest list — 2026-12-23 18:19 UTC
 
-New modules created between 2026-12-23 12:21 UTC and 2026-12-23 13:22 UTC.
+New modules created between 2026-12-23 17:23 UTC and 2026-12-23 18:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-23T13-22-41-10933Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-23T18-19-44-144968Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 13:15:31 | [qedfy/verify](https://jsr.io/qedfy/verify) | 0.1.1 | 58 |  |
-| 2026-12-23 13:21:09 | [qedfy/guard](https://jsr.io/qedfy/guard) | 0.1.1 | 64 |  |
+| 2026-12-23 17:40:43 | [escapebase44/base44-database-limits](https://jsr.io/escapebase44/base44-database-limits) | 1.0.0 | 100 | Base44 storage and database limits. Check which plan fits a record or CSV impor… |
+| 2026-12-23 17:41:22 | [hzrd149/nostrocket-cli](https://jsr.io/hzrd149/nostrocket-cli) | 0.1.1 | 94 | A cli tool for interacting with nostrocket |
+| 2026-12-23 17:49:56 | [escapebase44/base44-code-export](https://jsr.io/escapebase44/base44-code-export) | 1.0.0 | 88 | Compare Base44 code exports from ZIP or GitHub. Check whether a change to your… |
 
 ## Data source
 

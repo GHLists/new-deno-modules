@@ -1,0 +1,4 @@
+created_at,package,version,score,description
+2026-12-23T17:40:43.250558Z,escapebase44/base44-database-limits,1.0.0,100,Base44 storage and database limits. Check which plan fits a record or CSV import. Find missing and duplicate orders even when the row count matches.
+2026-12-23T17:41:22.818638Z,hzrd149/nostrocket-cli,0.1.1,94,A cli tool for interacting with nostrocket
+2026-12-23T17:49:56.085614Z,escapebase44/base44-code-export,1.0.0,88,"Compare Base44 code exports from ZIP or GitHub. Check whether a change to your app, a saved booking or a PDF appears in either copy. Runs locally."
