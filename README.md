@@ -13,16 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 12:21 UTC
+## Latest list — 2026-12-23 13:22 UTC
 
-New modules created between 2026-12-23 11:22 UTC and 2026-12-23 12:21 UTC.
+New modules created between 2026-12-23 12:21 UTC and 2026-12-23 13:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-23T12-21-22-00649Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-23T13-22-41-10933Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 11:31:54 | [zoomygames/weak-gpu](https://jsr.io/zoomygames/weak-gpu) | 0.1.0 | 100 | Guess whether a phone's graphics chip is too weak for your full WebGL or three.… |
-| 2026-12-23 11:34:31 | [receiptedit/receiptedit](https://jsr.io/receiptedit/receiptedit) | 1.0.0 | 94 | Client for the free ReceiptEdit API: invoice and receipt PDFs, EU e-invoices, t… |
+| 2026-12-23 13:15:31 | [qedfy/verify](https://jsr.io/qedfy/verify) | 0.1.1 | 58 |  |
+| 2026-12-23 13:21:09 | [qedfy/guard](https://jsr.io/qedfy/guard) | 0.1.1 | 64 |  |
 
 ## Data source
 
