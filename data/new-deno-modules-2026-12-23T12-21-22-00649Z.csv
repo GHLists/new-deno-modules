@@ -1,0 +1,3 @@
+created_at,package,version,score,description
+2026-12-23T11:31:54.798011Z,zoomygames/weak-gpu,0.1.0,100,"Guess whether a phone's graphics chip is too weak for your full WebGL or three.js scene, before you create the renderer. From the browser games at zoomygames.com."
+2026-12-23T11:34:31.494075Z,receiptedit/receiptedit,1.0.0,94,"Client for the free ReceiptEdit API: invoice and receipt PDFs, EU e-invoices, totals and US sales tax."
