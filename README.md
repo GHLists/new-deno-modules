@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 10:23 UTC
+## Latest list — 2026-12-23 11:22 UTC
 
-New modules created between 2026-12-23 09:19 UTC and 2026-12-23 10:23 UTC.
+New modules created between 2026-12-23 10:23 UTC and 2026-12-23 11:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-23T10-23-25-46953Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-23T11-22-08-455339Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 10:02:23 | [spotgoldvalue/gold-melt-value](https://jsr.io/spotgoldvalue/gold-melt-value) | 1.0.2 | 82 |  |
+| 2026-12-23 10:54:45 | [hx23840/transcript-formats](https://jsr.io/hx23840/transcript-formats) | 0.1.0 | 70 |  |
 
 ## Data source
 
