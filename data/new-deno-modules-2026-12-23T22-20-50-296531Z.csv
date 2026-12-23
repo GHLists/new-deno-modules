@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-23T21:48:44.89763Z,escapebase44/base44-lock-in,1.0.0,100,"Test Base44 vendor lock-in. Check which orders, uploads, sign-ins and reminders still worked after the original test app went offline."
