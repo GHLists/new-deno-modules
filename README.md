@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 23:21 UTC
+## Latest list — 2026-12-23 06:21 UTC
 
-New modules created between 2026-12-22 22:21 UTC and 2026-12-22 23:21 UTC.
+New modules created between 2026-12-23 05:19 UTC and 2026-12-23 06:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-22T23-21-50-695147Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-23T06-21-03-67983Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 22:47:14 | [dschz/solid-cytoscape](https://jsr.io/dschz/solid-cytoscape) | 1.0.0 | 76 |  |
+| 2026-12-23 05:54:41 | [zsqk/gh-activity](https://jsr.io/zsqk/gh-activity) | 0.1.0 | 58 |  |
 
 ## Data source
 
