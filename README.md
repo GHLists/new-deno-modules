@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 09:22 UTC
+## Latest list — 2026-12-24 14:20 UTC
 
-New modules created between 2026-12-24 08:20 UTC and 2026-12-24 09:22 UTC.
+New modules created between 2026-12-24 13:22 UTC and 2026-12-24 14:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-24T09-22-15-204477Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-24T14-20-14-623958Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 09:14:50 | [escapebase44/base44-offline](https://jsr.io/escapebase44/base44-offline) | 1.0.0 | 100 | Check offline saves from a Base44 app. Find lost, repeated or changed records a… |
+| 2026-12-24 13:45:48 | [remix-kbn/daisyui](https://jsr.io/remix-kbn/daisyui) | 0.1.0 | 64 |  |
 
 ## Data source
 
