@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 02:21 UTC
+## Latest list — 2026-12-24 03:23 UTC
 
-New modules created between 2026-12-24 01:19 UTC and 2026-12-24 02:21 UTC.
+New modules created between 2026-12-24 02:21 UTC and 2026-12-24 03:23 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-24T02-21-39-288628Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-24T03-23-01-313298Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 01:26:20 | [escapebase44/base44-backup-check](https://jsr.io/escapebase44/base44-backup-check) | 1.0.0 | 100 | Check a Base44 database backup for missing uploads, swapped PDFs and changed ow… |
+| 2026-12-24 02:44:09 | [seadanse/seadanse](https://jsr.io/seadanse/seadanse) | 0.1.2 | 100 | Official TypeScript client for the Seadanse API: create AI videos from text or… |
 
 ## Data source
 
