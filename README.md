@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 22:20 UTC
+## Latest list — 2026-12-24 00:19 UTC
 
-New modules created between 2026-12-23 21:20 UTC and 2026-12-23 22:20 UTC.
+New modules created between 2026-12-23 23:21 UTC and 2026-12-24 00:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-23T22-20-50-296531Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-24T00-19-13-356017Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 21:48:44 | [escapebase44/base44-lock-in](https://jsr.io/escapebase44/base44-lock-in) | 1.0.0 | 100 | Test Base44 vendor lock-in. Check which orders, uploads, sign-ins and reminders… |
+| 2026-12-23 23:27:20 | [refrax/cdp](https://jsr.io/refrax/cdp) | 0.0.2 | 100 | Wrapper for CDP |
 
 ## Data source
 
