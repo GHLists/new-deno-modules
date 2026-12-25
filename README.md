@@ -13,17 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 15:20 UTC
+## Latest list — 2026-12-25 18:20 UTC
 
-New modules created between 2026-12-25 14:21 UTC and 2026-12-25 15:20 UTC.
+New modules created between 2026-12-25 17:19 UTC and 2026-12-25 18:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-25T15-20-13-926094Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-25T18-20-50-84658Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 14:41:40 | [nova-violet-role/caliber-user-sdk](https://jsr.io/nova-violet-role/caliber-user-sdk) | 1.0.2 | 52 | The user driver of Collyrida: pace what you send to AI providers, settle every… |
-| 2026-12-25 14:41:47 | [nova-violet-role/caliber-provider-sdk](https://jsr.io/nova-violet-role/caliber-provider-sdk) | 1.0.2 | 35 |  |
-| 2026-12-25 14:41:48 | [nova-violet-role/regile](https://jsr.io/nova-violet-role/regile) | 0.1.1 | 23 |  |
+| 2026-12-25 17:38:07 | [chordroot/chord-diagram-svg](https://jsr.io/chordroot/chord-diagram-svg) | 1.0.2 | 58 |  |
+| 2026-12-25 18:11:16 | [solidora/process](https://jsr.io/solidora/process) | 0.1.0 | 82 |  |
 
 ## Data source
 
