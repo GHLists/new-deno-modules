@@ -1,0 +1,4 @@
+created_at,package,version,score,description
+2026-12-25T14:41:40.440133Z,nova-violet-role/caliber-user-sdk,1.0.2,52,"The user driver of Collyrida: pace what you send to AI providers, settle every turn against the provider's own bill. What is billed is what is paced."
+2026-12-25T14:41:47.894178Z,nova-violet-role/caliber-provider-sdk,1.0.2,35,
+2026-12-25T14:41:48.562717Z,nova-violet-role/regile,0.1.1,23,
