@@ -1,0 +1,5 @@
+created_at,package,version,score,description
+2026-12-26T21:53:02.795142Z,thaivisa/thailand-tm47-calendar,1.0.0,76,Zero-dependency Thailand Immigration TM47 90-day reporting window and TM30 24-hour notification deadline calculator in ES modules & TypeScript.
+2026-12-26T21:53:07.748594Z,thaivisa/thailand-tax-residency,1.0.0,76,Zero-dependency Thailand 180-day tax residency day counter (Revenue Code Section 41) with inclusive stay deduplication and cross-year splitting.
+2026-12-26T21:53:12.686804Z,thaivisa/thailand-dtv-rules,1.0.0,76,Zero-dependency Destination Thailand Visa (DTV) 180-day stay & extension calculator and structured eligibility rules dataset (JSON/CSV).
+2026-12-26T21:53:17.373998Z,thaivisa/thailand-living-cost-dataset,1.0.0,76,"Zero-dependency Thailand monthly cost-of-living calculator (THB) and 6-city expat/nomad baseline dataset (Bangkok, Chiang Mai, Phuket, Pattaya, Hua Hin, Koh Samui)."

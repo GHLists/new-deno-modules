@@ -13,18 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 21:20 UTC
+## Latest list — 2026-12-26 22:21 UTC
 
-New modules created between 2026-12-26 20:20 UTC and 2026-12-26 21:20 UTC.
+New modules created between 2026-12-26 21:20 UTC and 2026-12-26 22:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T21-20-58-524966Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-26T22-21-56-584435Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 20:28:47 | [shibisty/grapesjs-co2](https://jsr.io/shibisty/grapesjs-co2) | 0.1.0 | 41 |  |
-| 2026-12-26 20:51:53 | [thaivisa/thailand-visa-calendar](https://jsr.io/thaivisa/thailand-visa-calendar) | 1.0.0 | 76 | Zero-dependency Thailand visa-free stay calculator (30-day & rolling 90/180-day… |
-| 2026-12-26 20:51:57 | [thaivisa/thailand-travel-budget](https://jsr.io/thaivisa/thailand-travel-budget) | 1.0.0 | 76 | Zero-dependency Thailand travel budget calculator (THB) with 4-language (EN/ZH/… |
-| 2026-12-26 20:52:02 | [thaivisa/winter-card-frost](https://jsr.io/thaivisa/winter-card-frost) | 1.0.0 | 70 | Zero-dependency CSS snow effect, HTML5 Canvas snowfall animation, irregular sno… |
+| 2026-12-26 21:53:02 | [thaivisa/thailand-tm47-calendar](https://jsr.io/thaivisa/thailand-tm47-calendar) | 1.0.0 | 76 | Zero-dependency Thailand Immigration TM47 90-day reporting window and TM30 24-h… |
+| 2026-12-26 21:53:07 | [thaivisa/thailand-tax-residency](https://jsr.io/thaivisa/thailand-tax-residency) | 1.0.0 | 76 | Zero-dependency Thailand 180-day tax residency day counter (Revenue Code Sectio… |
+| 2026-12-26 21:53:12 | [thaivisa/thailand-dtv-rules](https://jsr.io/thaivisa/thailand-dtv-rules) | 1.0.0 | 76 | Zero-dependency Destination Thailand Visa (DTV) 180-day stay & extension calcul… |
+| 2026-12-26 21:53:17 | [thaivisa/thailand-living-cost-dataset](https://jsr.io/thaivisa/thailand-living-cost-dataset) | 1.0.0 | 76 | Zero-dependency Thailand monthly cost-of-living calculator (THB) and 6-city exp… |
 
 ## Data source
 
