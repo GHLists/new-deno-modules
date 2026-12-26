@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 09:20 UTC
+## Latest list — 2026-12-26 12:22 UTC
 
-New modules created between 2026-12-26 08:22 UTC and 2026-12-26 09:20 UTC.
+New modules created between 2026-12-26 11:21 UTC and 2026-12-26 12:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T09-20-53-610182Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-26T12-22-01-475665Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 08:45:49 | [biolabrun/sdk](https://jsr.io/biolabrun/sdk) | 0.1.1 | 88 | Official TypeScript SDK for the BioLab.run API: workspaces, projects, samples,… |
+| 2026-12-26 12:01:06 | [nandordudas/result-ts](https://jsr.io/nandordudas/result-ts) | 1.3.4 | 100 | Typed Result<T, E> for TypeScript: generator do-notation, using/await using cle… |
 
 ## Data source
 
