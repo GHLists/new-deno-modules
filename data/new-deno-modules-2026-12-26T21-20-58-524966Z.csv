@@ -1,0 +1,5 @@
+created_at,package,version,score,description
+2026-12-26T20:28:47.029584Z,shibisty/grapesjs-co2,0.1.0,41,
+2026-12-26T20:51:53.154294Z,thaivisa/thailand-visa-calendar,1.0.0,76,Zero-dependency Thailand visa-free stay calculator (30-day & rolling 90/180-day rules) and 78-passport open JSON dataset in ES modules & TypeScript.
+2026-12-26T20:51:57.797779Z,thaivisa/thailand-travel-budget,1.0.0,76,Zero-dependency Thailand travel budget calculator (THB) with 4-language (EN/ZH/JA/RU) accessible DOM widget and exact safe-integer arithmetic.
+2026-12-26T20:52:02.377758Z,thaivisa/winter-card-frost,1.0.0,70,"Zero-dependency CSS snow effect, HTML5 Canvas snowfall animation, irregular snowbank, and 2x procedural frosted-glass winter card UI."

@@ -13,15 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 19:20 UTC
+## Latest list — 2026-12-26 21:20 UTC
 
-New modules created between 2026-12-26 18:20 UTC and 2026-12-26 19:20 UTC.
+New modules created between 2026-12-26 20:20 UTC and 2026-12-26 21:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T19-20-59-493908Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-26T21-20-58-524966Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 18:54:16 | [zauberwuerfelloesen/cube-net-svg](https://jsr.io/zauberwuerfelloesen/cube-net-svg) | 1.0.0 | 100 | Tiny, dependency-free Rubik's Cube model: apply move sequences, invert algorith… |
+| 2026-12-26 20:28:47 | [shibisty/grapesjs-co2](https://jsr.io/shibisty/grapesjs-co2) | 0.1.0 | 41 |  |
+| 2026-12-26 20:51:53 | [thaivisa/thailand-visa-calendar](https://jsr.io/thaivisa/thailand-visa-calendar) | 1.0.0 | 76 | Zero-dependency Thailand visa-free stay calculator (30-day & rolling 90/180-day… |
+| 2026-12-26 20:51:57 | [thaivisa/thailand-travel-budget](https://jsr.io/thaivisa/thailand-travel-budget) | 1.0.0 | 76 | Zero-dependency Thailand travel budget calculator (THB) with 4-language (EN/ZH/… |
+| 2026-12-26 20:52:02 | [thaivisa/winter-card-frost](https://jsr.io/thaivisa/winter-card-frost) | 1.0.0 | 70 | Zero-dependency CSS snow effect, HTML5 Canvas snowfall animation, irregular sno… |
 
 ## Data source
 
