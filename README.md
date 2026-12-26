@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 12:22 UTC
+## Latest list — 2026-12-26 16:22 UTC
 
-New modules created between 2026-12-26 11:21 UTC and 2026-12-26 12:22 UTC.
+New modules created between 2026-12-26 15:21 UTC and 2026-12-26 16:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T12-22-01-475665Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-26T16-22-07-494742Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 12:01:06 | [nandordudas/result-ts](https://jsr.io/nandordudas/result-ts) | 1.3.4 | 100 | Typed Result<T, E> for TypeScript: generator do-notation, using/await using cle… |
+| 2026-12-26 15:31:15 | [pubbias/math](https://jsr.io/pubbias/math) | 1.2.0 | 100 | Zero-dependency Bayesian publication-bias shrinkage, Kaplan-Meier publication-l… |
+| 2026-12-26 16:01:28 | [sparkray/sdk](https://jsr.io/sparkray/sdk) | 0.2.1 | 88 | Official TypeScript SDK for SparkRay (https://sparkray.ai) — unified multimodal… |
 
 ## Data source
 

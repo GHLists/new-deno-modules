@@ -1,0 +1,3 @@
+created_at,package,version,score,description
+2026-12-26T15:31:15.680347Z,pubbias/math,1.2.0,100,"Zero-dependency Bayesian publication-bias shrinkage, Kaplan-Meier publication-lag maturity weights w(Δt), and #stack= Monthly Hype Tax math kernel for PubBias (pubbias.com/methodology)."
+2026-12-26T16:01:28.359444Z,sparkray/sdk,0.2.1,88,Official TypeScript SDK for SparkRay (https://sparkray.ai) — unified multimodal AI API with transparent pay-as-you-go USD pricing.
