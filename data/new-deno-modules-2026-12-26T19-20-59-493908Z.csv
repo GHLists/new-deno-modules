@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-26T18:54:16.644868Z,zauberwuerfelloesen/cube-net-svg,1.0.0,100,"Tiny, dependency-free Rubik's Cube model: apply move sequences, invert algorithms and render the unfolded cube net as SVG."

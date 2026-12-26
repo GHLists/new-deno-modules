@@ -13,20 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 18:20 UTC
+## Latest list — 2026-12-26 19:20 UTC
 
-New modules created between 2026-12-26 17:19 UTC and 2026-12-26 18:20 UTC.
+New modules created between 2026-12-26 18:20 UTC and 2026-12-26 19:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T18-20-29-407017Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-26T19-20-59-493908Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 17:29:38 | [cosys/macer](https://jsr.io/cosys/macer) | 0.3.0 | 88 |  |
-| 2026-12-26 17:30:37 | [cosys/cbor](https://jsr.io/cosys/cbor) | 0.3.0 | 88 |  |
-| 2026-12-26 17:31:29 | [cosys/meta](https://jsr.io/cosys/meta) | 0.3.0 | 88 |  |
-| 2026-12-26 17:31:57 | [cosys/parquet](https://jsr.io/cosys/parquet) | 0.1.1 | 88 |  |
-| 2026-12-26 17:32:28 | [cosys/arrow-flight](https://jsr.io/cosys/arrow-flight) | 0.1.1 | 88 |  |
-| 2026-12-26 17:32:56 | [cosys/datafusion](https://jsr.io/cosys/datafusion) | 0.1.1 | 88 |  |
+| 2026-12-26 18:54:16 | [zauberwuerfelloesen/cube-net-svg](https://jsr.io/zauberwuerfelloesen/cube-net-svg) | 1.0.0 | 100 | Tiny, dependency-free Rubik's Cube model: apply move sequences, invert algorith… |
 
 ## Data source
 
