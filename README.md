@@ -13,16 +13,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 16:22 UTC
+## Latest list — 2026-12-26 18:20 UTC
 
-New modules created between 2026-12-26 15:21 UTC and 2026-12-26 16:22 UTC.
+New modules created between 2026-12-26 17:19 UTC and 2026-12-26 18:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T16-22-07-494742Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-26T18-20-29-407017Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 15:31:15 | [pubbias/math](https://jsr.io/pubbias/math) | 1.2.0 | 100 | Zero-dependency Bayesian publication-bias shrinkage, Kaplan-Meier publication-l… |
-| 2026-12-26 16:01:28 | [sparkray/sdk](https://jsr.io/sparkray/sdk) | 0.2.1 | 88 | Official TypeScript SDK for SparkRay (https://sparkray.ai) — unified multimodal… |
+| 2026-12-26 17:29:38 | [cosys/macer](https://jsr.io/cosys/macer) | 0.3.0 | 88 |  |
+| 2026-12-26 17:30:37 | [cosys/cbor](https://jsr.io/cosys/cbor) | 0.3.0 | 88 |  |
+| 2026-12-26 17:31:29 | [cosys/meta](https://jsr.io/cosys/meta) | 0.3.0 | 88 |  |
+| 2026-12-26 17:31:57 | [cosys/parquet](https://jsr.io/cosys/parquet) | 0.1.1 | 88 |  |
+| 2026-12-26 17:32:28 | [cosys/arrow-flight](https://jsr.io/cosys/arrow-flight) | 0.1.1 | 88 |  |
+| 2026-12-26 17:32:56 | [cosys/datafusion](https://jsr.io/cosys/datafusion) | 0.1.1 | 88 |  |
 
 ## Data source
 

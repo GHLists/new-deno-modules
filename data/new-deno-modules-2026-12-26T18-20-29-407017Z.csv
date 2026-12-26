@@ -1,0 +1,7 @@
+created_at,package,version,score,description
+2026-12-26T17:29:38.576526Z,cosys/macer,0.3.0,88,
+2026-12-26T17:30:37.620727Z,cosys/cbor,0.3.0,88,
+2026-12-26T17:31:29.010283Z,cosys/meta,0.3.0,88,
+2026-12-26T17:31:57.115316Z,cosys/parquet,0.1.1,88,
+2026-12-26T17:32:28.899883Z,cosys/arrow-flight,0.1.1,88,
+2026-12-26T17:32:56.270579Z,cosys/datafusion,0.1.1,88,
