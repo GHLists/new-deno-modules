@@ -13,18 +13,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 22:21 UTC
+## Latest list — 2026-12-27 02:23 UTC
 
-New modules created between 2026-12-26 21:20 UTC and 2026-12-26 22:21 UTC.
+New modules created between 2026-12-27 01:18 UTC and 2026-12-27 02:23 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-26T22-21-56-584435Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-27T02-23-20-284687Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 21:53:02 | [thaivisa/thailand-tm47-calendar](https://jsr.io/thaivisa/thailand-tm47-calendar) | 1.0.0 | 76 | Zero-dependency Thailand Immigration TM47 90-day reporting window and TM30 24-h… |
-| 2026-12-26 21:53:07 | [thaivisa/thailand-tax-residency](https://jsr.io/thaivisa/thailand-tax-residency) | 1.0.0 | 76 | Zero-dependency Thailand 180-day tax residency day counter (Revenue Code Sectio… |
-| 2026-12-26 21:53:12 | [thaivisa/thailand-dtv-rules](https://jsr.io/thaivisa/thailand-dtv-rules) | 1.0.0 | 76 | Zero-dependency Destination Thailand Visa (DTV) 180-day stay & extension calcul… |
-| 2026-12-26 21:53:17 | [thaivisa/thailand-living-cost-dataset](https://jsr.io/thaivisa/thailand-living-cost-dataset) | 1.0.0 | 76 | Zero-dependency Thailand monthly cost-of-living calculator (THB) and 6-city exp… |
+| 2026-12-27 02:10:28 | [ursamu/notes](https://jsr.io/ursamu/notes) | 0.1.0 | 41 |  |
+| 2026-12-27 02:10:44 | [ursamu/vendor-plugin](https://jsr.io/ursamu/vendor-plugin) | 1.1.0 | 47 |  |
+| 2026-12-27 02:10:57 | [ursamu/cyberpunk-plugin](https://jsr.io/ursamu/cyberpunk-plugin) | 1.0.0 | 52 |  |
 
 ## Data source
 
