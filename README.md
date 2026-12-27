@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 19:22 UTC
+## Latest list — 2026-12-27 20:20 UTC
 
-New modules created between 2026-12-27 18:21 UTC and 2026-12-27 19:22 UTC.
+New modules created between 2026-12-27 19:22 UTC and 2026-12-27 20:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-27T19-22-00-590883Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-27T20-20-36-361726Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 19:09:48 | [frantss/config](https://jsr.io/frantss/config) | 0.1.0 | 47 |  |
+| 2026-12-27 19:37:23 | [biru/docx-viewer](https://jsr.io/biru/docx-viewer) | 0.1.1 | 100 | A zero-dependency TypeScript `.docx` viewer rendered directly onto HTML5 Canvas… |
 
 ## Data source
 

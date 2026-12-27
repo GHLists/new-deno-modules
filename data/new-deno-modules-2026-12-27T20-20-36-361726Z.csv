@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-27T19:37:23.422349Z,biru/docx-viewer,0.1.1,100,A zero-dependency TypeScript `.docx` viewer rendered directly onto HTML5 Canvas using native Web Platform APIs.
