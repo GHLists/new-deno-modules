@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 15:19 UTC
+## Latest list — 2026-12-27 16:19 UTC
 
-New modules created between 2026-12-27 14:20 UTC and 2026-12-27 15:19 UTC.
+New modules created between 2026-12-27 15:19 UTC and 2026-12-27 16:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-27T15-19-56-234748Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-27T16-19-14-849768Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 14:30:08 | [cosys/mailbox](https://jsr.io/cosys/mailbox) | 0.6.2 | 100 | The server side of the mailbox in @cosys/peer: signed sign-in, five-minute Couc… |
+| 2026-12-27 15:41:43 | [cosys/piroh](https://jsr.io/cosys/piroh) | 0.1.0 | 100 | Direct, encrypted connections between two devices in Node.js, Bun and Deno, for… |
 
 ## Data source
 
