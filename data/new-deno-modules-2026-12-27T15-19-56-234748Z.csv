@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-27T14:30:08.309375Z,cosys/mailbox,0.6.2,100,"The server side of the mailbox in @cosys/peer: signed sign-in, five-minute CouchDB tokens that open one mailbox in one direction, and the directory of signed records. It cannot read the mail. No dependencies."
