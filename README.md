@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 20:20 UTC
+## Latest list — 2026-12-28 00:19 UTC
 
-New modules created between 2026-12-27 19:22 UTC and 2026-12-27 20:20 UTC.
+New modules created between 2026-12-27 23:20 UTC and 2026-12-28 00:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-27T20-20-36-361726Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-28T00-19-10-376015Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 19:37:23 | [biru/docx-viewer](https://jsr.io/biru/docx-viewer) | 0.1.1 | 100 | A zero-dependency TypeScript `.docx` viewer rendered directly onto HTML5 Canvas… |
+| 2026-12-27 23:46:54 | [peptideassistant/peptide-mass](https://jsr.io/peptideassistant/peptide-mass) | 1.0.0 | 76 | Formula, average mass, monoisotopic mass and m/z of a peptide from its one-lett… |
 
 ## Data source
 
