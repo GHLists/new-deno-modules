@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 16:20 UTC
+## Latest list — 2026-12-28 23:22 UTC
 
-New modules created between 2026-12-28 15:21 UTC and 2026-12-28 16:20 UTC.
+New modules created between 2026-12-28 22:19 UTC and 2026-12-28 23:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-28T16-20-43-961415Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-28T23-22-55-50032Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 15:49:26 | [solid-primitives/commerce](https://jsr.io/solid-primitives/commerce) | 0.1.0 | 70 |  |
+| 2026-12-28 23:06:13 | [collidor/ui-forms](https://jsr.io/collidor/ui-forms) | 1.2.0 | 58 |  |
 
 ## Data source
 
