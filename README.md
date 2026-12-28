@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 00:19 UTC
+## Latest list — 2026-12-28 05:19 UTC
 
-New modules created between 2026-12-27 23:20 UTC and 2026-12-28 00:19 UTC.
+New modules created between 2026-12-28 04:22 UTC and 2026-12-28 05:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-28T00-19-10-376015Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-28T05-19-30-834378Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 23:46:54 | [peptideassistant/peptide-mass](https://jsr.io/peptideassistant/peptide-mass) | 1.0.0 | 76 | Formula, average mass, monoisotopic mass and m/z of a peptide from its one-lett… |
+| 2026-12-28 04:43:58 | [spicyapi/sdk](https://jsr.io/spicyapi/sdk) | 0.9.1 | 58 |  |
 
 ## Data source
 
