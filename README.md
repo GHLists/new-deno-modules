@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 08:22 UTC
+## Latest list — 2026-12-29 11:20 UTC
 
-New modules created between 2026-12-29 07:21 UTC and 2026-12-29 08:22 UTC.
+New modules created between 2026-12-29 10:19 UTC and 2026-12-29 11:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T08-22-52-06639Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T11-20-59-973204Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 08:22:32 | [vidimus/mcp-mesh-repair](https://jsr.io/vidimus/mcp-mesh-repair) | 0.1.0 | 76 | Deterministic 3D mesh topology inspection, CAD tolerance verification, safe cop… |
+| 2026-12-29 10:42:23 | [ballast/artifact](https://jsr.io/ballast/artifact) | 0.1.1 | 11 |  |
+| 2026-12-29 11:01:28 | [goker/blackboard](https://jsr.io/goker/blackboard) | 4.0.1 | 100 | Zero-dependency real-time collaborative meeting whiteboard |
 
 ## Data source
 
