@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 05:19 UTC
+## Latest list — 2026-12-29 07:21 UTC
 
-New modules created between 2026-12-29 04:56 UTC and 2026-12-29 05:19 UTC.
+New modules created between 2026-12-29 06:21 UTC and 2026-12-29 07:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T05-19-15-238204Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T07-21-13-835415Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 05:11:33 | [stankotorg/workshop-glossary](https://jsr.io/stankotorg/workshop-glossary) | 1.0.0 | 82 |  |
+| 2026-12-29 06:53:03 | [mh185/multichain-memo-address-validator](https://jsr.io/mh185/multichain-memo-address-validator) | 1.0.0 | 100 | Deterministic 46-chain Web3 address format and mandatory destination tag / memo… |
 
 ## Data source
 
