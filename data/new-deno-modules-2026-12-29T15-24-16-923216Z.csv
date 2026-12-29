@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-29T14:54:22.014152Z,hector-ae21/http-response-client,3.1.1,88,"HTTP errors for both sides of an API: typed error catalogs, RFC 9457 problem details handlers for Express, Fastify, NestJS, Hono, Koa, hapi and more, and a fetch or axios client"
