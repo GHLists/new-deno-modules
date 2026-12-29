@@ -13,16 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 18:21 UTC
+## Latest list — 2026-12-29 20:19 UTC
 
-New modules created between 2026-12-29 17:21 UTC and 2026-12-29 18:21 UTC.
+New modules created between 2026-12-29 19:21 UTC and 2026-12-29 20:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T18-21-37-885318Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T20-19-34-981134Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 17:32:08 | [resilientmq/core](https://jsr.io/resilientmq/core) | 3.1.1 | 100 | RabbitMQ consumer and publisher with publisher confirms, delayed retries, a dea… |
-| 2026-12-29 17:49:20 | [ballast/websocket](https://jsr.io/ballast/websocket) | 0.2.0 | 5 |  |
+| 2026-12-29 19:47:14 | [skmtc/gen-blood-json](https://jsr.io/skmtc/gen-blood-json) | 0.1.0 | 58 |  |
+| 2026-12-29 19:47:51 | [skmtc/gen-blood-http](https://jsr.io/skmtc/gen-blood-http) | 0.1.0 | 47 |  |
 
 ## Data source
 
