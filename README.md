@@ -13,22 +13,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 02:19 UTC
+## Latest list — 2026-12-29 04:56 UTC
 
-New modules created between 2026-12-29 01:19 UTC and 2026-12-29 02:19 UTC.
+New modules created between 2026-12-29 03:19 UTC and 2026-12-29 04:56 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T02-19-44-404988Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T04-56-06-700513Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 01:41:49 | [goker/droparea](https://jsr.io/goker/droparea) | 2.0.0 | 100 | Zero-dependency accessible drag-and-drop file & image upload zone |
-| 2026-12-29 02:05:42 | [goker/flipclock](https://jsr.io/goker/flipclock) | 3.0.0 | 100 | Zero-dependency accessible mechanical split-flap clock, countdown, and stopwatch |
-| 2026-12-29 02:10:31 | [eigenbasis/core](https://jsr.io/eigenbasis/core) | 0.1.0 | 64 |  |
-| 2026-12-29 02:10:57 | [eigenbasis/preact](https://jsr.io/eigenbasis/preact) | 0.1.0 | 82 |  |
-| 2026-12-29 02:11:47 | [eigenbasis/react](https://jsr.io/eigenbasis/react) | 0.1.0 | 82 |  |
-| 2026-12-29 02:12:06 | [eigenbasis/solid](https://jsr.io/eigenbasis/solid) | 0.1.0 | 82 |  |
-| 2026-12-29 02:12:32 | [eigenbasis/svelte](https://jsr.io/eigenbasis/svelte) | 0.1.0 | 82 |  |
-| 2026-12-29 02:12:56 | [eigenbasis/vue](https://jsr.io/eigenbasis/vue) | 0.1.0 | 82 |  |
+| 2026-12-29 03:24:46 | [ballast/core](https://jsr.io/ballast/core) | 0.1.0 | 11 |  |
+| 2026-12-29 04:12:31 | [ballast/obs](https://jsr.io/ballast/obs) | 0.1.0 | 5 |  |
+| 2026-12-29 04:12:51 | [ballast/twitch](https://jsr.io/ballast/twitch) | 0.1.0 | 23 |  |
+| 2026-12-29 04:13:05 | [ballast/cli](https://jsr.io/ballast/cli) | 0.1.0 | 64 |  |
+| 2026-12-29 04:18:11 | [morganhalephoto/squareimg](https://jsr.io/morganhalephoto/squareimg) | 0.1.0 | 76 |  |
+| 2026-12-29 04:51:53 | [alexindigo/gitter](https://jsr.io/alexindigo/gitter) | 0.1.0 | 82 |  |
 
 ## Data source
 
