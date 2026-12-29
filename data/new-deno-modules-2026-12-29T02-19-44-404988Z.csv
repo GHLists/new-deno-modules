@@ -1,0 +1,9 @@
+created_at,package,version,score,description
+2026-12-29T01:41:49.109418Z,goker/droparea,2.0.0,100,Zero-dependency accessible drag-and-drop file & image upload zone
+2026-12-29T02:05:42.424566Z,goker/flipclock,3.0.0,100,"Zero-dependency accessible mechanical split-flap clock, countdown, and stopwatch"
+2026-12-29T02:10:31.540599Z,eigenbasis/core,0.1.0,64,
+2026-12-29T02:10:57.303942Z,eigenbasis/preact,0.1.0,82,
+2026-12-29T02:11:47.341082Z,eigenbasis/react,0.1.0,82,
+2026-12-29T02:12:06.236429Z,eigenbasis/solid,0.1.0,82,
+2026-12-29T02:12:32.616457Z,eigenbasis/svelte,0.1.0,82,
+2026-12-29T02:12:56.38618Z,eigenbasis/vue,0.1.0,82,
