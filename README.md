@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 23:22 UTC
+## Latest list — 2026-12-29 01:19 UTC
 
-New modules created between 2026-12-28 22:19 UTC and 2026-12-28 23:22 UTC.
+New modules created between 2026-12-29 00:21 UTC and 2026-12-29 01:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-28T23-22-55-50032Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T01-19-42-944579Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 23:06:13 | [collidor/ui-forms](https://jsr.io/collidor/ui-forms) | 1.2.0 | 58 |  |
+| 2026-12-29 00:45:33 | [goker/canvasresize](https://jsr.io/goker/canvasresize) | 2.0.1 | 100 | Zero-dependency client-side image resize, crop, rotate, and format conversion |
 
 ## Data source
 
