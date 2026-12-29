@@ -13,20 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 04:56 UTC
+## Latest list — 2026-12-29 05:19 UTC
 
-New modules created between 2026-12-29 03:19 UTC and 2026-12-29 04:56 UTC.
+New modules created between 2026-12-29 04:56 UTC and 2026-12-29 05:19 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T04-56-06-700513Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T05-19-15-238204Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 03:24:46 | [ballast/core](https://jsr.io/ballast/core) | 0.1.0 | 11 |  |
-| 2026-12-29 04:12:31 | [ballast/obs](https://jsr.io/ballast/obs) | 0.1.0 | 5 |  |
-| 2026-12-29 04:12:51 | [ballast/twitch](https://jsr.io/ballast/twitch) | 0.1.0 | 23 |  |
-| 2026-12-29 04:13:05 | [ballast/cli](https://jsr.io/ballast/cli) | 0.1.0 | 64 |  |
-| 2026-12-29 04:18:11 | [morganhalephoto/squareimg](https://jsr.io/morganhalephoto/squareimg) | 0.1.0 | 76 |  |
-| 2026-12-29 04:51:53 | [alexindigo/gitter](https://jsr.io/alexindigo/gitter) | 0.1.0 | 82 |  |
+| 2026-12-29 05:11:33 | [stankotorg/workshop-glossary](https://jsr.io/stankotorg/workshop-glossary) | 1.0.0 | 82 |  |
 
 ## Data source
 
