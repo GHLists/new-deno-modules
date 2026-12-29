@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 07:21 UTC
+## Latest list — 2026-12-29 08:22 UTC
 
-New modules created between 2026-12-29 06:21 UTC and 2026-12-29 07:21 UTC.
+New modules created between 2026-12-29 07:21 UTC and 2026-12-29 08:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T07-21-13-835415Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-29T08-22-52-06639Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 06:53:03 | [mh185/multichain-memo-address-validator](https://jsr.io/mh185/multichain-memo-address-validator) | 1.0.0 | 100 | Deterministic 46-chain Web3 address format and mandatory destination tag / memo… |
+| 2026-12-29 08:22:32 | [vidimus/mcp-mesh-repair](https://jsr.io/vidimus/mcp-mesh-repair) | 0.1.0 | 76 | Deterministic 3D mesh topology inspection, CAD tolerance verification, safe cop… |
 
 ## Data source
 
