@@ -1,0 +1,8 @@
+created_at,package,version,score,description
+2026-12-29T21:02:07.42486Z,eigenfield/store,0.2.0,100,"A small reactive store for TypeScript: atoms, derived values and resources that load. Experimental."
+2026-12-29T21:02:33.340292Z,eigenfield/store-preact,0.2.0,100,Preact hooks for Eigenfield Store. Experimental.
+2026-12-29T21:02:55.402625Z,eigenfield/store-react,0.2.0,100,React hooks for Eigenfield Store. Experimental.
+2026-12-29T21:03:14.187409Z,eigenfield/store-solid,0.2.0,100,Solid primitives for Eigenfield Store. Experimental.
+2026-12-29T21:03:35.936508Z,eigenfield/store-svelte,0.2.0,100,Svelte functions for Eigenfield Store. Experimental.
+2026-12-29T21:03:54.751669Z,eigenfield/store-vue,0.2.0,100,Vue composables for Eigenfield Store. Experimental.
+2026-12-29T21:04:20.104969Z,saschawitaseck/webmcp-local,0.1.0,88,"Zero-dependency TypeScript toolkit and CLI for local-business JSON-LD truth validation, W3C WebMCP tool registration, /llms.txt generation, and async booking-hold state machines."
