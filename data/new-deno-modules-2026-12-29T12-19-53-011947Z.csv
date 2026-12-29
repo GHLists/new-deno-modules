@@ -1,0 +1,13 @@
+created_at,package,version,score,description
+2026-12-29T11:33:08.277888Z,tsdocurator/app,1.0.0,100,"Framework projects of tsdocurator: the templates for Vue, React, Svelte, Astro, Angular and plain TypeScript, and the generated zone that each build writes."
+2026-12-29T11:33:13.663316Z,tsdocurator/cli,1.0.0,100,The tsdocurator command and the createModel library call that runs the whole pipeline.
+2026-12-29T11:33:18.071046Z,tsdocurator/core,1.0.0,100,"The model, the comment tree, the extractor and the plugin interface of tsdocurator."
+2026-12-29T11:33:22.974669Z,tsdocurator/program,1.0.0,100,"Loads the TypeScript of each project, makes one program per project, and runs the extractor of tsdocurator."
+2026-12-29T11:33:27.543476Z,tsdocurator/protected,1.0.0,100,The reference middleware for the protected pages of a tsdocurator site: it gives a page only to a reader with a valid token.
+2026-12-29T11:33:32.732531Z,tsdocurator/resources,1.0.0,100,"Finds and renders the resources of a workspace (Markdown documents, READMEs and their assets) and its examples for tsdocurator."
+2026-12-29T11:33:37.734182Z,tsdocurator/runner,1.0.0,100,"The reference server of the tsdocurator Runner Protocol: compiles examples, and runs them on Node.js or for the page. Not hardened for a public network."
+2026-12-29T11:33:43.343684Z,tsdocurator/runner-protocol,1.0.0,100,"The tsdocurator Runner Protocol: the messages, their JSON Schema, fixtures and a conformance runner for servers that run examples."
+2026-12-29T11:33:49.595049Z,tsdocurator/site,1.0.0,100,The default generator of tsdocurator: a static multi-page documentation site from the linked model.
+2026-12-29T11:33:54.189837Z,tsdocurator/theme,1.0.0,100,"The default design system of tsdocurator: tokens for the four themes of the design deck, layered CSS, fonts and the icon map."
+2026-12-29T11:33:59.803877Z,tsdocurator/workspace,1.0.0,100,"Finds the projects of a workspace, gives each a role, and builds the module tree of each project for tsdocurator."
+2026-12-29T11:45:53.705309Z,pagefacet/pagefacet,0.1.0,52,
