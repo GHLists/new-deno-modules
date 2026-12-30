@@ -13,21 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 21:19 UTC
+## Latest list — 2026-12-30 04:18 UTC
 
-New modules created between 2026-12-29 20:19 UTC and 2026-12-29 21:19 UTC.
+New modules created between 2026-12-30 03:20 UTC and 2026-12-30 04:18 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-29T21-19-38-579247Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-30T04-18-48-691857Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 21:02:07 | [eigenfield/store](https://jsr.io/eigenfield/store) | 0.2.0 | 100 | A small reactive store for TypeScript: atoms, derived values and resources that… |
-| 2026-12-29 21:02:33 | [eigenfield/store-preact](https://jsr.io/eigenfield/store-preact) | 0.2.0 | 100 | Preact hooks for Eigenfield Store. Experimental. |
-| 2026-12-29 21:02:55 | [eigenfield/store-react](https://jsr.io/eigenfield/store-react) | 0.2.0 | 100 | React hooks for Eigenfield Store. Experimental. |
-| 2026-12-29 21:03:14 | [eigenfield/store-solid](https://jsr.io/eigenfield/store-solid) | 0.2.0 | 100 | Solid primitives for Eigenfield Store. Experimental. |
-| 2026-12-29 21:03:35 | [eigenfield/store-svelte](https://jsr.io/eigenfield/store-svelte) | 0.2.0 | 100 | Svelte functions for Eigenfield Store. Experimental. |
-| 2026-12-29 21:03:54 | [eigenfield/store-vue](https://jsr.io/eigenfield/store-vue) | 0.2.0 | 100 | Vue composables for Eigenfield Store. Experimental. |
-| 2026-12-29 21:04:20 | [saschawitaseck/webmcp-local](https://jsr.io/saschawitaseck/webmcp-local) | 0.1.0 | 88 | Zero-dependency TypeScript toolkit and CLI for local-business JSON-LD truth val… |
+| 2026-12-30 04:15:11 | [ningmeng8517-spec/socialmediascraper](https://jsr.io/ningmeng8517-spec/socialmediascraper) | 1.0.0 | 76 |  |
+| 2026-12-30 04:15:41 | [ningmeng8517-spec/gikyapi](https://jsr.io/ningmeng8517-spec/gikyapi) | 1.0.0 | 82 |  |
 
 ## Data source
 
