@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 12:20 UTC
+## Latest list — 2026-12-30 13:22 UTC
 
-New modules created between 2026-12-30 11:20 UTC and 2026-12-30 12:20 UTC.
+New modules created between 2026-12-30 12:20 UTC and 2026-12-30 13:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-30T12-20-50-580549Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-30T13-22-08-115092Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 11:54:14 | [depcred/math](https://jsr.io/depcred/math) | 2.1.0 | 100 | Zero-dependency V2.1 G1-G5 dependency download de-inflation, role-quantile Star… |
+| 2026-12-30 12:22:13 | [allratestoday/sdk](https://jsr.io/allratestoday/sdk) | 1.4.24 | 52 |  |
 
 ## Data source
 
