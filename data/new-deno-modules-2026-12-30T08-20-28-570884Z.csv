@@ -1,0 +1,2 @@
+created_at,package,version,score,description
+2026-12-30T07:40:55.689634Z,automatio/client,0.1.0,76,"Client for the Automatio API: give an AI agent a task, search the web, read a page, take a screenshot."

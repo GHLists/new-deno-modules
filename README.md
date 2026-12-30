@@ -13,16 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 04:18 UTC
+## Latest list — 2026-12-30 08:20 UTC
 
-New modules created between 2026-12-30 03:20 UTC and 2026-12-30 04:18 UTC.
+New modules created between 2026-12-30 07:20 UTC and 2026-12-30 08:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-30T04-18-48-691857Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-30T08-20-28-570884Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 04:15:11 | [ningmeng8517-spec/socialmediascraper](https://jsr.io/ningmeng8517-spec/socialmediascraper) | 1.0.0 | 76 |  |
-| 2026-12-30 04:15:41 | [ningmeng8517-spec/gikyapi](https://jsr.io/ningmeng8517-spec/gikyapi) | 1.0.0 | 82 |  |
+| 2026-12-30 07:40:55 | [automatio/client](https://jsr.io/automatio/client) | 0.1.0 | 76 | Client for the Automatio API: give an AI agent a task, search the web, read a p… |
 
 ## Data source
 
