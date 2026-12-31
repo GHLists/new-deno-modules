@@ -13,19 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 05:23 UTC
+## Latest list — 2026-12-31 15:20 UTC
 
-New modules created between 2026-12-31 04:21 UTC and 2026-12-31 05:23 UTC.
+New modules created between 2026-12-31 14:24 UTC and 2026-12-31 15:20 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-31T05-23-07-212512Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-31T15-20-40-768858Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 04:53:06 | [tundraconnect/github](https://jsr.io/tundraconnect/github) | 0.1.0 | 100 | Typed GitHub REST API client: create, read, update, label and comment on issues… |
-| 2026-12-31 04:53:08 | [tundraconnect/gitlab](https://jsr.io/tundraconnect/gitlab) | 0.1.0 | 100 | Typed GitLab REST API client for gitlab.com and self-managed servers: create, r… |
-| 2026-12-31 04:53:11 | [tundraconnect/gitea](https://jsr.io/tundraconnect/gitea) | 0.1.0 | 100 | Typed Gitea and Forgejo API client, Codeberg included: create, read, update, la… |
-| 2026-12-31 04:55:30 | [ballast/effect-zigbee](https://jsr.io/ballast/effect-zigbee) | 0.10.0 | 35 |  |
-| 2026-12-31 04:55:49 | [ballast/zigbee](https://jsr.io/ballast/zigbee) | 0.10.0 | 35 |  |
+| 2026-12-31 14:28:59 | [codemonument/event-bus-transport](https://jsr.io/codemonument/event-bus-transport) | 1.0.0 | 52 |  |
 
 ## Data source
 
