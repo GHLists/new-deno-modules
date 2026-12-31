@@ -13,18 +13,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 04:21 UTC
+## Latest list — 2026-12-31 05:23 UTC
 
-New modules created between 2026-12-31 03:20 UTC and 2026-12-31 04:21 UTC.
+New modules created between 2026-12-31 04:21 UTC and 2026-12-31 05:23 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-31T04-21-14-139482Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-31T05-23-07-212512Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 03:50:48 | [ballast/adb](https://jsr.io/ballast/adb) | 0.9.0 | 41 |  |
-| 2026-12-31 03:50:57 | [ballast/effect-adb](https://jsr.io/ballast/effect-adb) | 0.9.0 | 41 |  |
-| 2026-12-31 03:51:07 | [ballast/google-cast](https://jsr.io/ballast/google-cast) | 0.9.0 | 41 |  |
-| 2026-12-31 03:51:16 | [ballast/effect-google-cast](https://jsr.io/ballast/effect-google-cast) | 0.9.0 | 35 |  |
+| 2026-12-31 04:53:06 | [tundraconnect/github](https://jsr.io/tundraconnect/github) | 0.1.0 | 100 | Typed GitHub REST API client: create, read, update, label and comment on issues… |
+| 2026-12-31 04:53:08 | [tundraconnect/gitlab](https://jsr.io/tundraconnect/gitlab) | 0.1.0 | 100 | Typed GitLab REST API client for gitlab.com and self-managed servers: create, r… |
+| 2026-12-31 04:53:11 | [tundraconnect/gitea](https://jsr.io/tundraconnect/gitea) | 0.1.0 | 100 | Typed Gitea and Forgejo API client, Codeberg included: create, read, update, la… |
+| 2026-12-31 04:55:30 | [ballast/effect-zigbee](https://jsr.io/ballast/effect-zigbee) | 0.10.0 | 35 |  |
+| 2026-12-31 04:55:49 | [ballast/zigbee](https://jsr.io/ballast/zigbee) | 0.10.0 | 35 |  |
 
 ## Data source
 

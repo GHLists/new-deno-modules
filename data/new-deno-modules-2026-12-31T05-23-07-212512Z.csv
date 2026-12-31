@@ -1,0 +1,6 @@
+created_at,package,version,score,description
+2026-12-31T04:53:06.409423Z,tundraconnect/github,0.1.0,100,"Typed GitHub REST API client: create, read, update, label and comment on issues, open and merge pull requests, read repositories, manage repository webhooks, and verify and parse webhook deliveries."
+2026-12-31T04:53:08.82004Z,tundraconnect/gitlab,0.1.0,100,"Typed GitLab REST API client for gitlab.com and self-managed servers: create, read, update, label and comment on issues, open and merge merge requests, read projects, manage project webhooks, and verify and parse webhook deliveries."
+2026-12-31T04:53:11.255728Z,tundraconnect/gitea,0.1.0,100,"Typed Gitea and Forgejo API client, Codeberg included: create, read, update, label and comment on issues, open and merge pull requests, read repositories, manage repository webhooks, and verify and parse webhook deliveries."
+2026-12-31T04:55:30.563517Z,ballast/effect-zigbee,0.10.0,35,
+2026-12-31T04:55:49.1384Z,ballast/zigbee,0.10.0,35,
