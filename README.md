@@ -13,15 +13,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 00:22 UTC
+## Latest list — 2026-12-31 04:21 UTC
 
-New modules created between 2026-12-30 23:19 UTC and 2026-12-31 00:22 UTC.
+New modules created between 2026-12-31 03:20 UTC and 2026-12-31 04:21 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-31T00-22-45-665268Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-31T04-21-14-139482Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 00:15:55 | [eigenfield/store-angular](https://jsr.io/eigenfield/store-angular) | 0.3.0 | 82 |  |
+| 2026-12-31 03:50:48 | [ballast/adb](https://jsr.io/ballast/adb) | 0.9.0 | 41 |  |
+| 2026-12-31 03:50:57 | [ballast/effect-adb](https://jsr.io/ballast/effect-adb) | 0.9.0 | 41 |  |
+| 2026-12-31 03:51:07 | [ballast/google-cast](https://jsr.io/ballast/google-cast) | 0.9.0 | 41 |  |
+| 2026-12-31 03:51:16 | [ballast/effect-google-cast](https://jsr.io/ballast/effect-google-cast) | 0.9.0 | 35 |  |
 
 ## Data source
 
