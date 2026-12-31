@@ -13,17 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 20:23 UTC
+## Latest list — 2026-12-31 00:22 UTC
 
-New modules created between 2026-12-30 19:21 UTC and 2026-12-30 20:23 UTC.
+New modules created between 2026-12-30 23:19 UTC and 2026-12-31 00:22 UTC.
 
-[Full CSV](data/new-deno-modules-2026-12-30T20-23-00-360585Z.csv)
+[Full CSV](data/new-deno-modules-2026-12-31T00-22-45-665268Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 19:27:14 | [codemonument/event-bus-rxjs](https://jsr.io/codemonument/event-bus-rxjs) | 1.0.0 | 82 |  |
-| 2026-12-30 19:51:45 | [ballast/effect-elgato-keylight](https://jsr.io/ballast/effect-elgato-keylight) | 0.9.0 | 35 |  |
-| 2026-12-30 19:51:56 | [ballast/elgato-keylight](https://jsr.io/ballast/elgato-keylight) | 0.9.0 | 41 |  |
+| 2026-12-31 00:15:55 | [eigenfield/store-angular](https://jsr.io/eigenfield/store-angular) | 0.3.0 | 82 |  |
 
 ## Data source
 
