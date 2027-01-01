@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 03:19 UTC
+## Latest list — 2027-01-01 22:21 UTC
 
-New modules created between 2027-01-01 02:19 UTC and 2027-01-01 03:19 UTC.
+New modules created between 2027-01-01 21:19 UTC and 2027-01-01 22:21 UTC.
 
-[Full CSV](data/new-deno-modules-2027-01-01T03-19-30-368481Z.csv)
+[Full CSV](data/new-deno-modules-2027-01-01T22-21-56-678914Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 02:20:00 | [osofos/safefetch](https://jsr.io/osofos/safefetch) | 0.1.1 | 94 |  |
+| 2027-01-01 22:16:50 | [latticejs/latticejs](https://jsr.io/latticejs/latticejs) | 0.1.0 | 52 |  |
 
 ## Data source
 
