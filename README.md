@@ -13,15 +13,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 06:22 UTC
+## Latest list — 2027-01-02 10:22 UTC
 
-New modules created between 2027-01-02 05:19 UTC and 2027-01-02 06:22 UTC.
+New modules created between 2027-01-02 09:18 UTC and 2027-01-02 10:22 UTC.
 
-[Full CSV](data/new-deno-modules-2027-01-02T06-22-11-633115Z.csv)
+[Full CSV](data/new-deno-modules-2027-01-02T10-22-07-757568Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 05:59:47 | [edigami/x12-view-model](https://jsr.io/edigami/x12-view-model) | 0.6.0 | 88 |  |
+| 2027-01-02 09:41:44 | [netsi/openrouter](https://jsr.io/netsi/openrouter) | 0.1.1 | 58 |  |
+| 2027-01-02 09:44:17 | [netsi/openrouter-elements](https://jsr.io/netsi/openrouter-elements) | 0.1.1 | 58 |  |
 
 ## Data source
 
