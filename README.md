@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 00:21 UTC
+## Latest list — 2027-01-02 01:19 UTC
 
-New modules created between 2027-01-01 23:21 UTC and 2027-01-02 00:21 UTC.
+New modules created between 2027-01-02 00:21 UTC and 2027-01-02 01:19 UTC.
 
-[Full CSV](data/new-deno-modules-2027-01-02T00-21-59-658218Z.csv)
+[Full CSV](data/new-deno-modules-2027-01-02T01-19-49-074636Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 23:21:48 | [bearmetal/bundler](https://jsr.io/bearmetal/bundler) | 0.1.0 | 76 |  |
+| 2027-01-02 01:09:14 | [ballast/sqlite](https://jsr.io/ballast/sqlite) | 0.11.0 | 41 |  |
 
 ## Data source
 
