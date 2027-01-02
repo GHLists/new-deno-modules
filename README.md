@@ -13,15 +13,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 01:19 UTC
+## Latest list — 2027-01-02 06:22 UTC
 
-New modules created between 2027-01-02 00:21 UTC and 2027-01-02 01:19 UTC.
+New modules created between 2027-01-02 05:19 UTC and 2027-01-02 06:22 UTC.
 
-[Full CSV](data/new-deno-modules-2027-01-02T01-19-49-074636Z.csv)
+[Full CSV](data/new-deno-modules-2027-01-02T06-22-11-633115Z.csv)
 
 | Created (UTC) | Package | Version | Score | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 01:09:14 | [ballast/sqlite](https://jsr.io/ballast/sqlite) | 0.11.0 | 41 |  |
+| 2027-01-02 05:59:47 | [edigami/x12-view-model](https://jsr.io/edigami/x12-view-model) | 0.6.0 | 88 |  |
 
 ## Data source
 
